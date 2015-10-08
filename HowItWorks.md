@@ -67,7 +67,15 @@ MyListActivity_.intent(context).myDateExtra(someDate).start();
 You can also use the `startActivityForResult()` equivalent:
 
 ```java
-MyListActivity_.intent(context).startForResult();
+MyListActivity_.intent(context).startForResult(REQUEST_CODE);
+```
+
+Note that you can use the [@OnActivityResult](https://github.com/excilys/androidannotations/wiki/OnActivityResult) annotation to get result code and extra value.
+
+```java
+@OnActivityResult(REQUEST_CODE)
+void onResult(int resultCode) {
+}
 ```
 
 ## Starting an annotated Service
