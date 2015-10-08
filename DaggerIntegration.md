@@ -99,6 +99,10 @@ public class DaggerModule {
 }
 ```
 
+## Injecting into other components
+
+Injecting [[into other components|AvailableAnnotations#enhanced-components]] like [[@EView|Enhance custom views]] or [[@EService|Enhance Services]] follows the same pattern which was described here. You have to call the injector in the constructor / creation lifecycle method, and add the generated class instead of the annotated class in the `@Module`'s `inject` parameter array.
+
 ## Providing @EBean
 
 If you want to use `Dagger` to inject an instance of an AA enhanced class, like [[@EBean|Enhance custom classes]], you have to add a `@Provides` method in your module. In that method, you have to create an instance of the generated class, by calling the generated methods manually.
