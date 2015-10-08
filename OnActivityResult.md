@@ -35,14 +35,14 @@ The annotation value is the key used for the result data. If not set, the field 
 Some usage examples of `@OnActivityResult.Extra` annotation :
 ```java
 @OnActivityResult(REQUEST_CODE)
-void onResult(int resultCode, Intent data, @Extra String value) {
+void onResult(int resultCode, Intent data, @OnActivityResult.Extra String value) {
 }
 
 @OnActivityResult(REQUEST_CODE)
-void onResult(int resultCode, @Extra(value = "key") String value) {
+void onResult(int resultCode, @OnActivityResult.Extra(value = "key") String value) {
 }
 
 @OnActivityResult(REQUEST_CODE)
-void onResult(@Extra String strVal, @Extra int intVal) {
+void onResult(@OnActivityResult.Extra String strVal, @OnActivityResult.Extra int intVal) {
 }
 ```
