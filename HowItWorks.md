@@ -69,7 +69,6 @@ You can also use the `startActivityForResult()` equivalent:
 ```java
 MyListActivity_.intent(context).startForResult(REQUEST_CODE);
 ```
-
 Note that you can use the [@OnActivityResult](https://github.com/excilys/androidannotations/wiki/OnActivityResult) annotation to get result code and extra value.
 
 ```java
@@ -77,7 +76,18 @@ Note that you can use the [@OnActivityResult](https://github.com/excilys/android
 void onResult(int resultCode) {
 }
 ```
+> Since AndroidAnnotations **3.3**
 
+You can easily pass [options](http://developer.android.com/reference/android/app/ActivityOptions.html) `Bundle` parameter using the intent builder:
+```java
+MyListActivity_.intent(context).withOptions(bundle).start();
+```
+> Since AndroidAnnotations **4.0**
+
+Activity [transition animations](http://developer.android.com/reference/android/app/Activity.html#overridePendingTransition(int, int)) can be added using the fluent intent builder.
+```java
+MyListActivity_.intent(context).start().withAnimation(enterAnimRes, exitAnimRes));
+```
 ## Starting an annotated Service
 
 In Android, you usually start a service this way:
