@@ -286,6 +286,40 @@ You can also return a `ResponseEntity` parameterized by the expected result type
 ResponseEntity<Event> getEvents(String location, int year);
 ```
 
+### @Field
+
+> Since AndroidAnnotations **4.0**
+
+This annotation can be used to add a form-encoded parameter to the request from a method parameter. The annotation value should be the name of the form-encoded parameter, if not specified, the method parameter name will be used as the name of the form-encoded parameter. This annotation only can be used with a method which be annotated with `@Post`, `@Put` or `@Patch`. To use this annotation, you must add `FormHttpMessageConverter` to the list of converters.
+```java
+@Rest(rootUrl = "http://myserver", converters = FormHttpMessageConverter.class)
+public interface RestClient {
+
+       @Post("/events/{id}")
+       EventList addEvent(String id, @Field String eventName);
+
+       @Post("/events/{id}")
+       EventList addEvent(String id, @Field("name") String eventName);
+}
+```
+
+### @Part
+
+> Since AndroidAnnotations **4.0**
+
+This annotation can be used to add a multi-part parameter to the request from a method parameter. The annotation value should be the name of the multi-part parameter, if not specified, the method parameter name will be used as the name of the multi-part parameter. This annotation only can be used with a method which be annotated with `@Post`, `@Put` or `@Patch`. To use this annotation, you must add `FormHttpMessageConverter` to the list of converters. 
+```java
+@Rest(rootUrl = "http://myserver", converters = FormHttpMessageConverter.class)
+public interface RestClient {
+
+       @Post("/events/{id}")
+       EventList addEvent(String id, @Part FileResource image);
+
+       @Post("/events/{id}")
+       EventList addEvent(String id, @Part("eventImage") FileResource image);
+}
+```
+
 ## @Get
 
 Send a request with GET HTTP Method. The example shows the different possible return types.
@@ -372,34 +406,6 @@ client.setHeader(HttpHeaders.CONTENT_TYPE, MediaType.MULTIPART_FORM_DATA_VALUE);
 client.uploadImage(1, data);
 ```
 > Note: you can use the [[@Part|Rest-API#Part]] annotation to pass the parts to individual method parameters.
-
-### @Field
-
-> Since AndroidAnnotations **4.0**
-
-This annotation can be used to add a form-encoded parameter to the request from a method parameter. The annotation value should be the name of the form-encoded parameter, if not specified, the method parameter name will be used as the name of the form-encoded parameter. This annotation only can be used with POST requests, hence the method must be annotated with `@Post`. To use this annotation, you must add `FormHttpMessageConverter` to the list of converters.
-```java
-@Rest(rootUrl = "http://myserver", converters = FormHttpMessageConverter.class)
-public interface RestClient {
-
-       @Post("/events/{id}")
-       EventList addEvent(String id, @Field String eventName);
-}
-```
-
-### @Part
-
-> Since AndroidAnnotations **4.0**
-
-This annotation can be used to add a multi-part parameter to the request from a method parameter. The annotation value should be the name of the multi-part parameter, if not specified, the method parameter name will be used as the name of the multi-part parameter. This annotation only can be used with POST requests, hence the method must be annotated with `@Post`. To use this annotation, you must add `FormHttpMessageConverter` to the list of converters. 
-```java
-@Rest(rootUrl = "http://myserver", converters = FormHttpMessageConverter.class)
-public interface RestClient {
-
-       @Post("/events/{id}")
-       EventList addEvent(String id, @Part FileResource image);
-}
-```
 
 ## @Put
 
