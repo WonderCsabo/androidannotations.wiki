@@ -1,6 +1,6 @@
 ## Integrating Dagger and AndroidAnnotations
 
-Dagger and AndroidAnnotations can easily work together, combined usage of both frameworks is described here. This guide uses `Dagger 1`; for `Dagger 2`, this may not apply completely. The article assumes that the reader is familiar with `Dagger 1` usage of normal Android projects. If not, the [Dagger documentation](http://square.github.io/dagger/) and [example projects](https://github.com/square/dagger/tree/master/examples) should be read first.
+Dagger and AndroidAnnotations can easily work together, combined usage of both frameworks is described here. This guide uses `Dagger 1`; for `Dagger 2`, see [[this|Dagger2Integration]] guide. The article assumes that the reader is familiar with `Dagger 1` usage of normal Android projects. If not, the [Dagger documentation](http://square.github.io/dagger/) and [example projects](https://github.com/square/dagger/tree/master/examples) should be read first.
 
 ### Injecting into @EActivity
 
@@ -13,8 +13,7 @@ public class DaggerActivity extends Activity {
 
     @AfterInject
     void onInjectDependencies() {
-        ObjectGraph objectGraph = ...; // obtain the graph as usual
-        objectGraph.inject(this);
+        ((MyApplication) getApplication()).component().inject(this);
     }
 
     @Inject
