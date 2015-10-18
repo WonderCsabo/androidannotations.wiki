@@ -405,7 +405,7 @@ client.setHeader(HttpHeaders.CONTENT_TYPE, MediaType.MULTIPART_FORM_DATA_VALUE);
 
 client.uploadImage(1, data);
 ```
-> Note: you can use the [[@Part|Rest-API#Part]] annotation to pass the parts to individual method parameters.
+> Note: you can use the [[@Part|Rest-API#part]] annotation to pass the parts to individual method parameters.
 
 ## @Put
 
@@ -427,6 +427,22 @@ public interface MyRestClient {
 
   @Put("/events/{id}")
   void updateEventNoEntityById(long id);
+
+}
+```
+
+## @Patch
+
+Send a request with PATCH HTTP method.
+
+The PATCH HTTP method is used to add partial objects to a REST resource. You only need to add a parameter representing the object to your annotated method. The allowed return types are the same as `@Get`.
+
+```java
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
+public interface MyRestClient {
+
+  @Patch("/events/{id}")
+  void addEventById(Event event, long id);
 
 }
 ```

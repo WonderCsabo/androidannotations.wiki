@@ -114,6 +114,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@Get|Rest API#get]]
 * [[@Post|Rest API#post]]
 * [[@Put|Rest API#put]]
+* [[@Patch|Rest API#patch]]
 * [[@Delete|Rest API#delete]]
 * [[@Options|Rest API#options]]
 * [[@Head|Rest API#head]]
