@@ -55,10 +55,19 @@ public class MyActivity extends Activity {
 
     @Override
     protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
         setIntent(intent);
     }
 }
 ```
+
+> Since AndroidAnnotations **3.2**
+
+When a method annotated with `@AfterExtras` is present in the activity, we override the `onNewIntent()` method to call `setIntent()`. 
+
+> Since AndroidAnnotations **4.0**
+
+**WARNING:** Starting with Android Annotations 4.0 we no longer override `onNewIntent()` and you have to override it by yourself if needed.
 
 ## Executing code after extras injection
 
