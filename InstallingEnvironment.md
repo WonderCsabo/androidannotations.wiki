@@ -6,7 +6,7 @@ Developing an annotation processor is not something very common, but hopefully w
 
   * Install [Git](http://git-scm.com/)
   * Install [Maven >= 3.2.1](http://maven.apache.org/download.cgi)
-  * Install [IntelliJ 15 EAP](https://confluence.jetbrains.com/display/IDEADEV/IDEA+15+EAP)
+  * Install [IntelliJ 15](https://www.jetbrains.com/idea/download)
   * Install the [latest version](http://developer.android.com/sdk/installing/index.html) of the **Android SDK**
     * In the SDK Manager, Install the latest **SDK Tools**, **Build Tools**, **Platform Tools** and **SDK Platform 16**
 
@@ -34,12 +34,8 @@ Compile-tests can be found under the *src/test/java* folder of the processor mod
 
 These tests can be found in the test modules (*xx-test*) under the *src/test/java* folder. These tests verify that the generated code compiles, and also run it then assert the expected runtime behavior.
 
-* Go to **Run** > **Edit configurations**.
-* Click the green button, and add a new *JUnit* configuration.
-* Choose *All in directory* in **Test kind**, then browse for the *src/test/java* folder of the desired module.
-* Under the **Choose classpath of module** spinner, selected the same module.
-
-Now you can run the configuration in the **Run** menu or from the toolbar. If you want, you can create configurations for single packages, classes or even methods. Unfortunately you cannot run the tests right from the editor like the compile-time tests, due to an [IntelliJ bug](https://youtrack.jetbrains.com/issue/IDEA-144779).
+* To run these tests, simply open a test class, and in the left side of the editor, click the test marker.
+* Alternatively, you can right click a package, folder or the test module itself in the Project explorer, then select *Run tests in* or *Debug tests in*.
 
 ## Debugging processing in the test projects
 
