@@ -58,11 +58,11 @@ android {
 
 If you want to use snapshot versions of AndroidAnnotations, you should configure your project with the snapshot repository.
 
-Add this to your build.gradle file:
+Add this to your build.gradle file to access snapshots repo:
 ```groovy
 repositories {
     maven {
-        url = 'https://oss.sonatype.org/content/repositories/snapshots' // For snapshots
+        url = 'https://oss.sonatype.org/content/repositories/snapshots'
     }
 }
 ```
