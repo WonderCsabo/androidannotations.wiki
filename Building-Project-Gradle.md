@@ -9,7 +9,7 @@ buildscript {
     }
     dependencies {
         // replace with the current version of the Android plugin
-        classpath 'com.android.tools.build:gradle:1.2.2'
+        classpath 'com.android.tools.build:gradle:1.3.1'
         // replace with the current version of the android-apt plugin
         classpath 'com.neenbedankt.gradle.plugins:android-apt:1.4'
     }
@@ -44,13 +44,45 @@ apt {
 }
 
 android {
-    compileSdkVersion 22
-    buildToolsVersion "22.0.1"
+    compileSdkVersion 23
+    buildToolsVersion "23.0.2"
 
     defaultConfig {
         minSdkVersion 9
-        targetSdkVersion 22
+        targetSdkVersion 23
     }
+}
+```
+
+## Snapshots
+
+If you want to use snapshot versions of AndroidAnnotations, you should configure your project with the snapshot repository.
+
+Add this to your build.gradle file:
+```groovy
+repositories {
+    maven {
+        url = 'https://oss.sonatype.org/content/repositories/snapshots' // For snapshots
+    }
+}
+```
+
+Then, under `def AAVersion = 'XXX'`, add snapshot version this way:
+```groovy
+def AAVersion = 'XXX'
+def AASnapshotVersion = 'XXX-SNAPSHOT'
+```
+with XXX being the snapshot version. For 4.0 snapshot version, it would be:
+```groovy
+def AASnapshotVersion = '4.0-SNAPSHOT'
+```
+
+Finally, in dependencies, where you use `$AAVersion`, use `$AASnapshotVersion` instead:
+
+```groovy
+dependencies {
+    apt "org.androidannotations:androidannotations:$AASnapshotVersion"
+    compile "org.androidannotations:androidannotations-api:$AASnapshotVersion"
 }
 ```
 
