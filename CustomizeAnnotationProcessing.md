@@ -74,6 +74,12 @@ The `FileAppender` is used by default, since it is useful to see historically wh
 
 `generateFinalClasses` is used to set if generated classes should be final or not. The default value is `true`.
 
+## library
+
+> **Type:** boolean
+
+Indicates that the project is an Android [library project](https://github.com/excilys/androidannotations/wiki/Library-projects). The default value is `false`.
+
 # How to use options
 
 You should first check the [configuration](https://github.com/DayS/androidannotations/wiki/Configuration) page to verify your configuration is fine according to your build tool and IDE. Then, please follow one of these instructions to customize annotation processing.
