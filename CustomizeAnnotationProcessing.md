@@ -42,7 +42,7 @@ If the output folder can't be resolve you can specify an output file by using `l
 
 > **Type:** string, enum(trace, debug, info, warn, error)
 
-The default log level is set to DEBUG. In case of issues, it could be useful to change it to TRACE with `logLevel` option.
+The default log level is set to `WARN`. In case of issues, it could be useful to change it to `TRACE` with `logLevel` option.
 
 ## logAppenderConsole
 
