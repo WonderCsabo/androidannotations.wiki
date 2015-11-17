@@ -286,6 +286,24 @@ You can also return a `ResponseEntity` parameterized by the expected result type
 ResponseEntity<Event> getEvents(String location, int year);
 ```
 
+### @Body 
+
+> Since AndroidAnnotations **4.0**
+
+This annotation can be used to add a http message body parameter to the request from a method parameter. This annotation only can be used with a method which be annotated with `@Post`, `@Put`, `@Delete` or `@Patch`. Only one `@Body` parameter is acceptable in the method.
+
+```java
+@Rest(rootUrl = "http://myserver", converters = FormHttpMessageConverter.class)
+public interface RestClient {
+
+       @Post("/events/{id}")
+       EventList addEvent(String id, @Body String string);
+
+       @Post("/events/{id}")
+       EventList addEvent(String id, @Body Event event);
+}
+```
+
 ### @Field
 
 > Since AndroidAnnotations **4.0**
@@ -349,16 +367,16 @@ The POST HTTP method is used to add objects to a REST resource. You only need to
 public interface MyRestClient {
 
   @Post("/events")
-  void addEvent(Event event);
+  void addEvent(@Body Event event);
 
   @Post("/events/{id}")
-  void addEventById(Event event, long id);
+  void addEventById(@Body Event event, long id);
 
   @Post("/events")
-  Event addAndReturnEvent(Event event);
+  Event addAndReturnEvent(@Body Event event);
 
   @Post("/events")
-  ResponseEntity<Event> addAndReturnResponseEntity(Event event);
+  ResponseEntity<Event> addAndReturnResponseEntity(@Body Event event);
 
 }
 ```
@@ -377,7 +395,7 @@ A form can be posted by using `FormHttpMessageConverter` as a converter and pass
 public interface MyRestClient {
 
   @Post("/events/{id}")
-  void submitEventForm(long id, LinkedMultiValueMap<String, String> formData);
+  void submitEventForm(long id, @Body LinkedMultiValueMap<String, String> formData);
 }
 ```
 
@@ -387,7 +405,7 @@ A multipart POST request can be created in the following way, for example file u
 public interface UploadClient extends RestClientHeaders {
     @Post("/Image/{id}")
     @RequiresHeader(HttpHeaders.CONTENT_TYPE)  
-    String uploadImage(int id, MultiValueMap<String, Object> data);     
+    String uploadImage(int id, @Body MultiValueMap<String, Object> data);     
 }
 ```
 ```java
@@ -417,10 +435,10 @@ The allowed return types are the same as `@Get`.
 public interface MyRestClient {
 
   @Put("/events")
-  void updateEvent(Event event);
+  void updateEvent(@Body Event event);
 
   @Put("/events/{id}")
-  Event updateEventById(Event event, long id);
+  Event updateEventById(@Body Event event, long id);
 
   @Put("/events")
   void updateEventNoEntity();
@@ -442,7 +460,7 @@ The PATCH HTTP method is used to add partial objects to a REST resource. You onl
 public interface MyRestClient {
 
   @Patch("/events/{id}")
-  void addEventById(Event event, long id);
+  void addEventById(@Body Event event, long id);
 
 }
 ```
@@ -463,7 +481,7 @@ public interface MyRestClient {
   Event deleteEventById(long id);
 
   @Delete("/events/{id}")
-  void deleteEventWithEntityById(Event event, long id);
+  void deleteEventWithEntityById(@Body Event event, long id);
 }
 ```
 
@@ -523,7 +541,7 @@ public interface MyRestClient {
 
   @Post("/entity")
   @Accept(MediaType.APPLICATION_XML)
-  Event addEvent(Event event);
+  Event addEvent(@Body Event event);
 
 }
 ```
@@ -769,24 +787,22 @@ public interface MyService extends RestClientHeaders {
 	 */
 	ResponseEntity<EventList> getEvents2(String location, int year) throws RestClientException;
 
-	// There should be max 1 parameter that is not mapped to an attribute. This
-	// parameter will be used as the post entity.
 	@Post("/events/")
 	@Accept(MediaType.APPLICATION_JSON)
-	Event addEvent(Event event);
+	Event addEvent(@Body Event event);
 
 	@Post("/events/{year}/")
-	Event addEvent(Event event, int year);
+	Event addEvent(@Body Event event, int year);
 
 	@Post("/events/")
-	ResponseEntity<Event> addEvent2(Event event);
+	ResponseEntity<Event> addEvent2(@Body Event event);
 
 	@Post("/events/{year}/")
 	@Accept(MediaType.APPLICATION_JSON)
-	ResponseEntity<Event> addEvent2(Event event, int year);
+	ResponseEntity<Event> addEvent2(@Body Event event, int year);
 
 	@Put("/events/{id}")
-	void updateEvent(Event event, int id);
+	void updateEvent(@Body Event event, int id);
 
 	// url variables are mapped to method parameter names.
 	@Delete("/events/{id}")
