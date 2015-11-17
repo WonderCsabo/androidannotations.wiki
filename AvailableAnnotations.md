@@ -126,6 +126,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@SetsCookie|Rest API#setscookie]]
 * [[@RequiresCookieInUrl|Rest API#requirescookieinurl]]
 * [[@Path|Rest API#path-annotation]]
+* [[@Body|Rest API#body]]
 * [[@Field|Rest API#field]]
 * [[@Part|Rest API#part]]
 * [[@Header|Rest API#header--headers]]
