@@ -218,7 +218,7 @@ Let's clarify some points before starting with REST API methods.
 
 ### Placeholders
 
-For each type of REST call you can add URL parameters by writing the parameter names in brackets and you **MUST** define them all as parameters of your method.
+For each type of REST call you can add URL parameters by writing the parameter names in brackets and you **MUST** define them all as annotated parameters of your method.
 
 ```java
 @Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
@@ -226,15 +226,15 @@ public interface MyRestClient {
 
   // OK
   @Get("/events/{year}/{location}")
-  EventList getEventsByYearAndLocation(int year, String location);
+  EventList getEventsByYearAndLocation(@Path int year, @Path String location);
 
   // OK
   @Get("/events/{year}/{location}")
-  EventList getEventsByLocationAndYear(String location, int year);
+  EventList getEventsByLocationAndYear(@Path String location, @Path int year);
 
   // WRONG
   @Get("/events/{year}/{location}")
-  EventList getEventsByLocation(String location); // Wrong, "year" must be defined.
+  EventList getEventsByLocation(@Path String location); // Wrong, "year" must be defined with `@Path`.
 }
 ```
 
@@ -248,10 +248,10 @@ You can annotate your method parameters with the `@Path` annotation, to explicit
 public interface MyRestClient {
 
   @Get("/events/{year}/{location}")
-  EventList getEventsByYearAndLocation(@Path int year, String location);
+  EventList getEventsByYearAndLocation(@Path int year, @Path String location);
 
   @Get("/events/{year}/{location}")
-  EventList getEventsByLocationAndYear(String @Path("location") place, int year);
+  EventList getEventsByLocationAndYear(String @Path("location") place, @Path int year);
 }
 ```
 
@@ -267,7 +267,7 @@ Before this version you can't directly return a parameterized class but you can 
 
 ```java
 @Get("/events/{year}/{location}")
-EventList getEvents(String location, int year);
+EventList getEvents(@Path String location, @Path int year);
 ```
 
 With 
@@ -283,7 +283,7 @@ You can also return a `ResponseEntity` parameterized by the expected result type
 
 ```java
 @Get("/events/{year}/{location}")
-ResponseEntity<Event> getEvents(String location, int year);
+ResponseEntity<Event> getEvents(@Path String location, @Path int year);
 ```
 
 ### @Body 
@@ -297,10 +297,10 @@ This annotation can be used to add a http message body parameter to the request 
 public interface RestClient {
 
        @Post("/events/{id}")
-       EventList addEvent(String id, @Body String string);
+       EventList addEvent(@Path String id, @Body String string);
 
        @Post("/events/{id}")
-       EventList addEvent(String id, @Body Event event);
+       EventList addEvent(@Path String id, @Body Event event);
 }
 ```
 
@@ -314,10 +314,10 @@ This annotation can be used to add a form-encoded parameter to the request from 
 public interface RestClient {
 
        @Post("/events/{id}")
-       EventList addEvent(String id, @Field String eventName);
+       EventList addEvent(@Path String id, @Field String eventName);
 
        @Post("/events/{id}")
-       EventList addEvent(String id, @Field("name") String eventName);
+       EventList addEvent(@Path String id, @Field("name") String eventName);
 }
 ```
 
@@ -331,10 +331,10 @@ This annotation can be used to add a multi-part parameter to the request from a 
 public interface RestClient {
 
        @Post("/events/{id}")
-       EventList addEvent(String id, @Part FileResource image);
+       EventList addEvent(@Path String id, @Part FileResource image);
 
        @Post("/events/{id}")
-       EventList addEvent(String id, @Part("eventImage") FileResource image);
+       EventList addEvent(@Path String id, @Part("eventImage") FileResource image);
 }
 ```
 
@@ -346,14 +346,14 @@ Your method can return nothing,
 
 ```java
 @Get("/events/{id}")
-void getEvent(long id);
+void getEvent(@Path long id);
 ```
 
 or a class representing the object contained in the HTTP response. The binding from JSON/XML to Object is automatically done by the RestTemplate according the defined converters, please check the [related documentation](http://static.springsource.org/spring-android/docs/1.0.x/reference/htmlsingle/#rest-template-howtoget).
 
 ```java
 @Get("/events/{id}")
-Event getEvent(long id);
+Event getEvent(@Path long id);
 ```
 
 ## @Post
@@ -370,7 +370,7 @@ public interface MyRestClient {
   void addEvent(@Body Event event);
 
   @Post("/events/{id}")
-  void addEventById(@Body Event event, long id);
+  void addEventById(@Body Event event, @Path long id);
 
   @Post("/events")
   Event addAndReturnEvent(@Body Event event);
@@ -395,7 +395,7 @@ A form can be posted by using `FormHttpMessageConverter` as a converter and pass
 public interface MyRestClient {
 
   @Post("/events/{id}")
-  void submitEventForm(long id, @Body LinkedMultiValueMap<String, String> formData);
+  void submitEventForm(@Path long id, @Body LinkedMultiValueMap<String, String> formData);
 }
 ```
 
@@ -405,7 +405,7 @@ A multipart POST request can be created in the following way, for example file u
 public interface UploadClient extends RestClientHeaders {
     @Post("/Image/{id}")
     @RequiresHeader(HttpHeaders.CONTENT_TYPE)  
-    String uploadImage(int id, @Body MultiValueMap<String, Object> data);     
+    String uploadImage(@Path int id, @Body MultiValueMap<String, Object> data);     
 }
 ```
 ```java
@@ -438,13 +438,13 @@ public interface MyRestClient {
   void updateEvent(@Body Event event);
 
   @Put("/events/{id}")
-  Event updateEventById(@Body Event event, long id);
+  Event updateEventById(@Body Event event, @Path long id);
 
   @Put("/events")
   void updateEventNoEntity();
 
   @Put("/events/{id}")
-  void updateEventNoEntityById(long id);
+  void updateEventNoEntityById(@Path long id);
 
 }
 ```
@@ -460,7 +460,7 @@ The PATCH HTTP method is used to add partial objects to a REST resource. You onl
 public interface MyRestClient {
 
   @Patch("/events/{id}")
-  void addEventById(@Body Event event, long id);
+  void addEventById(@Body Event event, @Path long id);
 
 }
 ```
@@ -478,10 +478,10 @@ public interface MyRestClient {
   void deleteEvents();
 
   @Delete("/events/{id}")
-  Event deleteEventById(long id);
+  Event deleteEventById(@Path long id);
 
   @Delete("/events/{id}")
-  void deleteEventWithEntityById(@Body Event event, long id);
+  void deleteEventWithEntityById(@Body Event event, @Path long id);
 }
 ```
 
@@ -498,7 +498,7 @@ public interface MyRestClient {
   Set<HttpMethod> getEventOptions();
 
   @Options("/events/{year}/{location}")
-  Set<HttpMethod> getEventOptions(String location, int year);
+  Set<HttpMethod> getEventOptions(@Path String location, @Path int year);
 }
 ```
 
@@ -515,7 +515,7 @@ public interface MyRestClient {
   HttpHeaders getEventHeader();
     
   @Head("/events/{year}/{location}")
-  HttpHeaders getEventHeader2(String location, int year);
+  HttpHeaders getEventHeader2(@Path String location, @Path int year);
 
 }
 ```
@@ -537,7 +537,7 @@ public interface MyRestClient {
 
   @Get("/events/{id}")
   @Accept(MediaType.APPLICATION_JSON)
-  Event getEvent(long id);
+  Event getEvent(@Path long id);
 
   @Post("/entity")
   @Accept(MediaType.APPLICATION_XML)
@@ -572,7 +572,7 @@ To set the header's value you have to create a `void setHeader(String name, Stri
 public interface MyRestClient {
   @Get("/events/{id}")
   @RequiresHeader("myHeader")
-  Event getEvent(long id);
+  Event getEvent(@Path long id);
   
   void setHeader(String name, String value);
   String getHeader(String name);
@@ -592,7 +592,7 @@ You can add static headers to your requests by annotating them with the `@Header
 public interface MyRestClient {
   @Get("/events/{id}")
   @Header(name = "Cache-Control", value = "max-age=640000")
-  Event getEvent(long id);
+  Event getEvent(@Path long id);
 
   @Get("/events/")
   @Headers({
@@ -618,7 +618,7 @@ To set the cookie's value you have to create a `void setCookie(String name, Stri
 public interface MyRestClient {
   @Get("/events/{id}")
   @RequiresCookie("session")
-  Event getEvent(long id);
+  Event getEvent(@Path long id);
   
   void setCookie(String name, String value);
   String getCookie(String name);
@@ -646,7 +646,7 @@ To set the authentication object you have to create `void setAuthentication(Http
 public interface MyRestClient {
   @Get("/events/{id}")
   @RequiresAuthentication
-  Event getEvent(long id);
+  Event getEvent(@Path long id);
   
   setHttpBasicAuth(String username, String password);
  }
@@ -665,7 +665,7 @@ This annotation is used to retrieve and store cookies from the HTTP response. Af
 public interface MyRestClient {
   @Get("/events/{id}")
   @SetsCookie({"xt"})
-  Event getEvent(long id);
+  Event getEvent(@Path long id);
  }
 ```
 
@@ -777,7 +777,7 @@ public interface MyService extends RestClientHeaders {
 	// url variables are mapped to method parameter names.
 	@Get("/events/{year}/{location}")
 	@Accept(MediaType.APPLICATION_JSON)
-	EventList getEvents(String location, int year);
+	EventList getEvents(@Path String location, @Path int year);
 
 	// The response can be a ResponseEntity<T>
 	@Get("/events/{year}/{location}")
@@ -785,7 +785,7 @@ public interface MyService extends RestClientHeaders {
 	 * You may (or may not) declare throwing RestClientException (as a reminder,
 	 * since it's a RuntimeException), but nothing else.
 	 */
-	ResponseEntity<EventList> getEvents2(String location, int year) throws RestClientException;
+	ResponseEntity<EventList> getEvents2(@Path String location, @Path int year) throws RestClientException;
 
 	@Post("/events/")
 	@Accept(MediaType.APPLICATION_JSON)
@@ -799,21 +799,21 @@ public interface MyService extends RestClientHeaders {
 
 	@Post("/events/{year}/")
 	@Accept(MediaType.APPLICATION_JSON)
-	ResponseEntity<Event> addEvent2(@Body Event event, int year);
+	ResponseEntity<Event> addEvent2(@Body Event event, @Path int year);
 
 	@Put("/events/{id}")
-	void updateEvent(@Body Event event, int id);
+	void updateEvent(@Body Event event, @Path int id);
 
 	// url variables are mapped to method parameter names.
 	@Delete("/events/{id}")
 	@RequiresAuthentication
-	void removeEvent(long id);
+	void removeEvent(@Path long id);
 
 	@Head("/events/{year}/{location}")
-	HttpHeaders getEventHeaders(String location, int year);
+	HttpHeaders getEventHeaders(@Path String location, @Path int year);
 
 	@Options("/events/{year}/{location}")
-	Set<HttpMethod> getEventOptions(String location, int year);
+	Set<HttpMethod> getEventOptions(@Path String location, @Path int year);
 
 	// if you need to add some configuration to the Spring RestTemplate.
 	RestTemplate getRestTemplate();
