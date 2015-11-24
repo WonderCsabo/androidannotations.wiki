@@ -55,6 +55,7 @@ android {
 ```
 
 ## Snapshots
+###Setup
 
 If you want to use snapshot versions of AndroidAnnotations, you should configure your project with the snapshot repository.
 
@@ -85,6 +86,20 @@ dependencies {
     compile "org.androidannotations:androidannotations-api:$AASnapshotVersion"
 }
 ```
+
+###Update
+Unlike release builds, where changing the version number to the next will make gradle fetch the new version on while building or assembling, snapshots keep the same version number, and are consequently not updated by gradle.
+
+Thankfully, there's a way to force gradle to update snapshots, but it may take some time, or a while, depending of your connection and the size of the downloaded dependencies. Therefore, you shouldn't run the command below if the current snapshot is already up to date (you can check the recent commits on this repo), or if there's minor changes which don't impact you.
+
+To perform the update, open a terminal in your root project's dir and add the `--refresh-dependencies` flag to any build gradle command.
+
+####Example
+As you are using a snapshot version, you are probably building a debug apk, so you can type:
+```shell
+./gradlew assembleDebug --refresh-dependencies
+```
+to assemble all your modules and update your project's dependencies, which should include AA's snapshot.
 
 ## Next step
 * Configure [[Eclipse|Eclipse-Project-Configuration]] or [[Intellij / Android Studio|Gradle-IntelliJ]]
