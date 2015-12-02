@@ -42,6 +42,7 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 * Listening to [text changes](TextChangeEvents) 
 * How to simplify handling of [Options Menu](Handling Options Menu)
 * Handling [key events](KeyEvents)
+* Listening to [page change events](PageChangeEvents) 
 
 ### Simple threading
 
