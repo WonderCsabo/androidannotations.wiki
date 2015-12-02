@@ -55,6 +55,9 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@KeyUp|KeyEvents]]
 * [[@KeyLongPress|KeyEvents]]
 * [[@KeyMultiple|KeyEvents]]
+* [[@PageScrollStateChanged|PageChangeEvents#pagescrollstatechanged]]
+* [[@PageScrolled|PageChangeEvents#pagescrolled]]
+* [[@PageSelected|PageChangeEvents#pageselected]]
 
 ## Threading
 
