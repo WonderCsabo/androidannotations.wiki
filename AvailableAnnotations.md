@@ -87,7 +87,8 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@Receiver.Extra|Receiving-intents]]
 * [[@ReceiverAction|Enhance-broadcastreceivers#receiveraction]]
 * [[@ReceiverAction.Extra|Enhance-broadcastreceivers#receiveraction]]
-* [[@IgnoredWhenDetached|IgnoredWhenDetached]]
+* [[@IgnoredWhenDetached|IgnoredWhenDetached#ignorewhendetached]]
+* [[@IgnoreWhen|IgnoredWhenDetached#ignorewhen]]
 * [[@WakeLock|WakeLocks]]
 
 ## Resource injection
