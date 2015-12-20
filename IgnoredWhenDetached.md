@@ -54,8 +54,8 @@ public class LoaderFragment extends Fragment {
     }
 
     @IgnoreWhen(IgnoreWhen.State.VIEW_DESTROYED)
-    void updateTitle(String title) {
-        getActivity().setTitle(title);
+    void setViewBackground(int resid) {
+        view.setBackgroundResource(resid);
     }
 }
 ```
