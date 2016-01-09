@@ -32,6 +32,26 @@ public class MyActivity extends Activity {
 }
 ```
 
+
+### Method based injection
+> Since AndroidAnnotations **4.0**
+
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+  @Extra("myStringExtra")
+  void setOneExtra(String myMessage){
+    // do something with myMessage
+  }
+  
+   void setMultipleExtrass(@Extra String myMessage, @Extra("myDateExtra") Date myDateExtraWithDefaultValue){
+    // do something with myMessage and myDateExtraWithDefaultValue
+  }
+
+}
+```
+
 Note that you can use the [intent builder](HowItWorks#intent-builder) to pass extra values.
 ```java
 MyActivity_.intent().myMessage("hello").start() ;
@@ -68,6 +88,7 @@ When a method annotated with `@AfterExtras` is present in the activity, we overr
 > Since AndroidAnnotations **4.0**
 
 **WARNING:** Starting with Android Annotations 4.0 we no longer override `onNewIntent()` and you have to override it by yourself if needed.
+
 
 ## Executing code after extras injection
 
