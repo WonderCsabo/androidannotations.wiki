@@ -751,6 +751,22 @@ public class MyActivity extends Activity {
 }
 ```
 
+
+### Method based injection
+> Since AndroidAnnotations **4.0**
+
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+  @RestService
+  void setMyRestClient(MyRestClient myRestClient){
+    // do something with myRestClient
+  }
+
+}
+```
+
 ## Handling errors
 
 Spring Rest Template throws runtime exceptions when there's an error. Checked exceptions would add unwanted boilerplate code to every interface/implementation of REST clients.
