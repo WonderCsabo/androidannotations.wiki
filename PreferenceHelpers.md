@@ -56,6 +56,26 @@ public class SettingsActivity extends PreferenceActivity {
 }
 ```
 
+
+### Method based injection
+> Since AndroidAnnotations **4.0**
+
+```java
+@EActivity
+public class SettingsActivity extends PreferenceActivity {
+
+  @PreferenceByKey(R.string.myPref1)
+  void setOnePreference(Preference myPreference1){
+    // do something with myPreference1
+  }
+  
+   void setMultiplePreferences(@PreferenceByKey(R.string.myPref1) Preference myPreference1, @PreferenceByKey(R.string.checkBoxPref) CheckBoxPreference checkBoxPref){
+    // do something with myPreference1 and checkBoxPref
+  }
+
+}
+```
+
 ## @PreferenceChange
 
 The `@PreferenceChange` annotation indicates that the annotated method will be called when the corresponding [`Preference`](http://developer.android.com/reference/android/preference/Preference.html) is about to be changed, and will receive events defined by [`OnPreferenceChangeListener.onPreferenceChange`](http://developer.android.com/reference/android/preference/Preference.OnPreferenceChangeListener.html).
