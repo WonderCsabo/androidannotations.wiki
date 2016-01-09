@@ -26,6 +26,23 @@ public class MyActivity extends Activity {
 }
 ```
 
+
+### Method based injection
+> Since AndroidAnnotations **4.0**
+
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+  @OrmLiteDao(helper = DatabaseHelper.class)
+  void setUserDao(UserDao userDao){
+    // do something with userDao
+  }
+
+}
+```
+
+
 The `@OrmLiteDao` annotation can be used from within [all enhanced components](Cookbook#enhanced-components).
 
 > Before AndroidAnnotations **4.0**
