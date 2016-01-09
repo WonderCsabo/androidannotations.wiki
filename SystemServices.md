@@ -22,3 +22,23 @@ public class MyActivity extends Activity {
 
 }
 ```
+
+
+### Method based injection
+> Since AndroidAnnotations **4.0**
+
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+  @SystemService
+  void setNotificationManager(NotificationManager notificationManager){
+    // do something with notificationManager
+  }
+  
+  void setMultipleServices(@SystemService NotificationManager notificationManager, @SystemService AudioManager audioManager){
+    // do something with notificationManager and audioManager
+  }
+
+}
+```
