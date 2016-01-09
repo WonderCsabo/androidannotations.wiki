@@ -159,6 +159,28 @@ public class MyClass {
 }
 ```
 
+
+### Method based injection
+> Since AndroidAnnotations **4.0**
+
+```java
+@EBean
+public class MyBean {
+
+  @RootContext
+  void setContext(Context context){
+    // do something with context
+  }
+  
+  @RootContext
+  void setService(Service service){
+    // do something with service
+  }
+
+}
+```
+
+
 In the `MyClass` instance referenced by the following activity, the `service` field of `MyClass` (see above) will be `null`.
 ```java
 @EActivity
