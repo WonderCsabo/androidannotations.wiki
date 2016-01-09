@@ -128,3 +128,25 @@ Here is the list of other supported resource annotations:
 * `@TextRes`
 * `@TextArrayRes`
 * `@StringArrayRes`
+
+
+### Method based injection
+> Since AndroidAnnotations **4.0**
+
+This works for all of the previously mentioned `@*Res` annotations.
+
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+  @ColorRes(R.color.backgroundColor)
+  void setOneResource(int someColor){
+    // do something with someColor
+  }
+  
+   void setMultipleBeans(@StringRes(R.string.hello) String myHelloString, @StringRes String hello){
+    // do something with myHelloString and hello
+  }
+
+}
+```
