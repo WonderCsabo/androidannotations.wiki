@@ -76,6 +76,23 @@ public class MyActivity extends Activity {
 }
 ```
 
+
+### Method based injection
+> Since AndroidAnnotations **4.0**
+
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+  @InjectMenu
+  void setMenu(Menu menu){
+    // do something with menu
+  }
+
+}
+```
+
+
 ## Multiple Options Menu
 
 > Since AndroidAnnotations **2.7**
