@@ -20,6 +20,27 @@ public class MyActivity extends Activity {
 }
 ```
 
+
+### Method based injection
+> Since AndroidAnnotations **4.0**
+
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+  @ViewById
+  void setOneView(EditText myEditText){
+    // do something with myEditText
+  }
+  
+   void setMultipleBeans(@ViewById EditText myEditText, @ViewById(R.id.myTextView) TextView textView){
+    // do something with myEditText and textView
+  }
+
+}
+```
+
+
 ## @AfterViews
 
 The `@AfterViews` annotation indicates that a **method** should be called after the views binding has happened.
@@ -106,6 +127,21 @@ public class MyActivity extends Activity {
     for (TextView textView : textViews) {
       textView.setText("Date: " + new Date());
     }
+  }
+}
+```
+
+
+### Method based injection
+> Since AndroidAnnotations **4.0**
+
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+  @ViewsById({R.id.myTextView1, R.id.myOtherTextView})
+  void setViews(List<TextView> textViews){
+    // do something with textViews
   }
 }
 ```
