@@ -2,7 +2,7 @@
 
   * [Does AndroidAnnotations have any perf impact?](#wiki-perf-impact)
 
-  * [Generating code ? Yuk! C'mon man, it's 2015!](#wiki-generating-code-why)
+  * [Generating code ? Yuk! C'mon man, it's 2016!](#wiki-generating-code-why)
 
   * [How do you compare to RoboGuice](#wiki-compare-roboguice)
 
@@ -34,7 +34,7 @@
 
 Short answer: _**no**_. **AndroidAnnotations** has a little compilation overhead (see [how it works](HowItWorks)), but the generated classes are good old classic Android code. No **reflection**. No **startup** time, and no runtime impact.
 
-### <a href="#wiki-generating-code-why" name="generating-code-why">Q</a> Generating code ? Yuk! C'mon man, it's 2015!
+### <a href="#wiki-generating-code-why" name="generating-code-why">Q</a> Generating code ? Yuk! C'mon man, it's 2016!
 Some people will argue that generating code should be avoided as much as possible. Here are the reasons why I think it can still be a good idea:
 
   * Thanks to Java6's Annotation Processing Tool, the code is automatically generated each time you compile. Which means the generated code is **always up to date**.
