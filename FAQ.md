@@ -28,6 +28,8 @@
 
   * [I updated to AA 3.0+ and I now have an "Invalid Package File" error](#wiki-invalidPackageFile)
 
+  * [When using Instant Run, AA adds EApplication error](#wiki-instantrun)
+
 ## General Answers
 
 ### <a href="#wiki-perf-impact" name="perf-impact">Q</a> Does **AndroidAnnotations** have any perf impact?
@@ -157,5 +159,11 @@ See issue [#592](https://github.com/excilys/androidannotations/issues/592) for m
 ### <a href="#wiki-invalidPackageFile" name="invalidPackageFile">Q</a> I updated to AA 3.0+ and I now have an "Invalid Package File" error
 
 This is a known issue of Dalvik due to the way it manage multiple interfaces inheritance. [An issue has been opened](https://code.google.com/p/android/issues/detail?id=22586) about this. You may have a class which implements too many interfaces. As said in the issue [#903](https://github.com/excilys/androidannotations/issues/903), AA 3.0+ add two extra interfaces on the generated class this bug may be thrown with no visible reason because of this. Sadly, we can't do much about this as we need theses extra interfaces to properly handle layout injection.
+
+↑[Back to top](#wiki-tech-questions)
+
+### <a href="#wiki-instantrun" name="instantrun">Q</a> When using Instant Run, AA adds EApplication error
+
+When using Instant Run, the Android Gradle Plugin changes the application in the full manifest to be a special application class which instruments the app to be able to use Instant Run. However this results in AA does not find the user defined application class and adds a compilation error. As a workaround, you can add the `library 'true'` processing option, so AA does not check declared components in the manifest, like [here](https://github.com/excilys/androidannotations/issues/1639#issuecomment-165477743).
 
 ↑[Back to top](#wiki-tech-questions)
