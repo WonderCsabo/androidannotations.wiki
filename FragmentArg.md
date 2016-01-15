@@ -23,6 +23,27 @@ public class MyFragment extends Fragment {
 }
 ```
 
+
+### Method based injection
+> Since AndroidAnnotations **4.0**
+
+```java
+@EFragment
+public class MyFragment extends Fragment {
+
+  @FragmentArg
+  void setOneFragmentArg(@FragmentArg("myStringArgument") String myMessage){
+    // do something with myMessage
+  }
+  
+   void setMultipleFragmentArgs(@FragmentArg String anotherStringArgument, @FragmentArg("myDateExtra") Date myDateArgument){
+    // do something with anotherStringArgument and myDateArgument
+  }
+
+}
+```
+
+
 The fragment builder will hold dedicated methods for these arguments:
 
 ```java

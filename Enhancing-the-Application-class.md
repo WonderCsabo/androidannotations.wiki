@@ -67,3 +67,18 @@ public class MyBean {
 ```
 
 > Since AndroidAnnotations **3.0**, the application class **must** be annotated with `@EApplication`.
+
+### Method based injection
+> Since AndroidAnnotations **4.0**
+
+```java
+@EBean
+public class MyBean {
+
+  @App
+  void setApplication(MyApplication application){
+    // do something with application
+  }
+
+}
+```

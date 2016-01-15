@@ -175,6 +175,35 @@ public class MyFragmentActivity extends FragmentActivity {
 }
 ```
 
+
+### Method based injection
+> Since AndroidAnnotations **4.0**
+
+```java
+@EActivity(R.layout.fragments)
+public class MyFragmentActivity extends FragmentActivity {
+
+  @FragmentById
+  void setOneFragmentById(MyFragment myFragmentId){
+    // do something with myFragmentId
+  }
+  
+   void setMultipleFragmentsById(@FragmentById MyFragment myFragmentId, @FragmentById(R.id.myFragment) MyFragment myFragmentId2){
+    // do something with myFragmentId and myFragmentId2
+  }
+
+  @FragmentByTag
+  void setOneFragmentByTag(MyFragment myFragmentTag){
+    // do something with myFragmentTag
+  }
+  
+   void setMultipleFragmentsByTag(@FragmentByTag MyFragment myFragmentTag, @FragmentByTag("myFragmentTag") MyFragment myFragmentTag2){
+    // do something with myFragmentTag and myFragmentTag2
+  }
+
+}
+```
+
 ### Note on `DialogFragment`s
 
 Unfortunetaly you cannot create a new `Dialog` instance in the `onCreateDialog()` method if you are using `@EFragment`. You should just call `super.onCreateDialog()`, then configure the returned `Dialog` instance. Then you can setup your views in a `@AfterViews` annotated method. Please read [this thread](https://github.com/excilys/androidannotations/issues/486#issuecomment-110672535) for more information

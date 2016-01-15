@@ -40,6 +40,26 @@ public class MyActivity extends Activity {
 }
 ```
 
+
+### Method based injection
+> Since AndroidAnnotations **4.0**
+
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+  @Pref
+  void setOnePref(MyPrefs_ myPrefs){
+    // do something with myPrefs
+  }
+  
+  void setMultiplePrefs(@Pref MyPrefs_ myPrefs, @Pref AnotherPrefs_ anotherPrefs){
+    // do something with myPrefs and anotherPrefs
+  }
+
+}
+```
+
 You can then start using it:
 
 ```java
