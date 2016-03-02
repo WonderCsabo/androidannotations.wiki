@@ -164,6 +164,6 @@ This is a known issue of Dalvik due to the way it manage multiple interfaces inh
 
 ### <a href="#wiki-instantrun" name="instantrun">Q</a> When using Instant Run, AA adds EApplication error
 
-When using Instant Run, the Android Gradle Plugin changes the application in the full manifest to be a special application class which instruments the app to be able to use Instant Run. However this results in AA does not find the user defined application class and adds a compilation error. AndroidAnnotations 4.0-SNAPSHOT handles this out of the box, you can update to it as described [here](https://github.com/excilys/androidannotations/wiki/Building-Project-Gradle#setup).
+The [latest Android Studio Beta](http://tools.android.com/recent/androidstudio20beta6available) solves this error, please update your IDE.
 
 ↑[Back to top](#wiki-tech-questions)
