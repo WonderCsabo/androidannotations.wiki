@@ -1,3 +1,5 @@
+> [Deprecated](https://developer.android.com/about/versions/marshmallow/android-6.0-changes.html#behavior-apache-http-client) since AndroidAnnotations **4.0**
+
 > Since AndroidAnnotations **2.6**
 
 ## @HttpsClient
