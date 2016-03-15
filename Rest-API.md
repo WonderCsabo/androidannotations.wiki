@@ -12,6 +12,10 @@ You should also read the Spring Android [RestTemplate Module Documentation](http
 
 From this release, you can use *Spring for Android* version *2.0*. Only *1.0* can be used with older AndroidAnnotations releases.
 
+> Since AndroidAnnotations **4.0**
+
+Since this release AA is modularized, and the REST functionality can be found in a plugin. To use the annotations listed below, you must [add the `rest-spring` plugin](https://github.com/excilys/androidannotations/wiki/Building-Project-Gradle#adding-more-aa-plugins) your project.
+
 # Create your REST API interface
 
 The Rest API works with a `@Rest` annotated interface. It's the entry point.
