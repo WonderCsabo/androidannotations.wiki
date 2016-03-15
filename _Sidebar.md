@@ -1,4 +1,4 @@
-### 10/07/2015 [[The 3.3.2 release is out !|ReleaseNotes#wiki-3.3.2]]
+### 15/03/2016 [[The 4.0 release is out !|ReleaseNotes#wiki-4.0]]
 
 ### Using AndroidAnnotations
 
