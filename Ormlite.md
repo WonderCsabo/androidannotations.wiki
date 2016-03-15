@@ -1,3 +1,5 @@
+This annotation is part of the [`ormlite` plugin](https://github.com/excilys/androidannotations/wiki/Building-Project-Gradle#adding-more-aa-plugins).
+
 > Since AndroidAnnotations 2.7
 
 Thanks to [Johan Poirier](https://github.com/johanpoirier), you may inject your [OrmLite](http://ormlite.com/) DAOs with the `@OrmLiteDao` annotation.
@@ -8,7 +10,7 @@ The `@OrmLiteDao` has one mandatory attribute :
 
 * `helper` should hold the class of your database helper (which should extend `com.j256.ormlite.android.apptools.OrmLiteSqliteOpenHelper`)
 
-**Note :** For getting and releasing the helper, we use the [`OpenHelperManager`](http://ormlite.com/javadoc/ormlite-android/com/j256/ormlite/android/apptools/OpenHelperManager.html) class, which cannot handle two different helpers at the same time. So if you are using multiple database helpers, be careful with `OrmLiteDao` annotations. 
+**Note :** For getting and releasing the helper, we use the [`OpenHelperManager`](http://ormlite.com/javadoc/ormlite-android/com/j256/ormlite/android/apptools/OpenHelperManager.html) class, which cannot handle two different helpers at the same time. So if you are using multiple database helpers, be careful with `OrmLiteDao` annotations.
 
 Usage:
 
