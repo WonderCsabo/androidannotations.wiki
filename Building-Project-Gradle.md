@@ -54,6 +54,17 @@ android {
 }
 ```
 
+##Adding more AA plugins
+
+If you are using more AA plugins, you must declare additional dependencies:
+```groovy
+dependencies {
+    apt "org.androidannotations:{plugin-name}:$AAVersion"
+    compile "org.androidannotations:{plugin-name}-api:$AAVersion"
+}
+```
+Substitute `{plugin-name}` with the real name of the plugin what you want to add.
+
 ## Snapshots
 ###Setup
 
