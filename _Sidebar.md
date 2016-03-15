@@ -28,3 +28,6 @@
 ### Improving AndroidAnnotations
 
 * [[Contributing]]
+
+### Extending AndroidAnnotations
+* [[Create an AA plugin|Creating-an-AndroidAnnotations-plugin]]
