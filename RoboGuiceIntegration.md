@@ -10,6 +10,10 @@ Since this release RoboGuice 1 support has been dropped in favor of RoboGuice 2.
 
 Since this release RoboGuice 3 and newer is only supported.
 
+> Since AndroidAnnotations **4.0**
+
+The RoboGuice integration is now split into an AA plugin. To use this functionality, you must [add the `roboguice` plugin](https://github.com/excilys/androidannotations/wiki/Building-Project-Gradle#adding-more-aa-plugins) to your project.
+
 [![Android Annotations Logo](https://github.com/excilys/androidannotations/wiki/img/aa-logo.png)](https://github.com/excilys/androidannotations/wiki/GettingStarted) | [![Roboguice Logo](http://roboguice.googlecode.com/files/roboguice.png)](http://code.google.com/p/roboguice) |
 ---|---------------|
 
