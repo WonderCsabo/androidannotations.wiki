@@ -44,7 +44,7 @@ Make sure your project is built at least with Java 1.6:
 
 ## Next steps
 
-* Configure [[Eclipse + Maven|Building-Project-Maven-Eclipse]] or [[IntelliJ + Maven|Maven-IntelliJIDEA]]
+* Configure [[IntelliJ + Maven|Maven-IntelliJIDEA]]
 * [[Start using|FirstActivity]] AndroidAnnotations
 
 ## Snapshots

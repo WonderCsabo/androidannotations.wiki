@@ -102,4 +102,4 @@ As you are using a snapshot version, you are probably building a debug apk, so y
 to assemble all your modules and update your project's dependencies, which should include AA's snapshot.
 
 ## Next step
-* Configure [[Eclipse|Eclipse-Project-Configuration]] or [[Intellij / Android Studio|Gradle-IntelliJ]]
+* Configure [[Intellij / Android Studio|Gradle-IntelliJ]]
