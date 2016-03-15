@@ -6,6 +6,8 @@ Releases are available as [standalone jars](Download) or via [Maven](Maven) or [
 
 Released on March 15, 2016
 
+After updating, please consult the [**migration guide**](https://github.com/excilys/androidannotations/wiki/4.0-migration-guide).
+
 ### Breaking changes
 * [#1480](https://github.com/excilys/androidannotations/issues/1480) Modularize library and enable writing plugins
 * [#1165](https://github.com/excilys/androidannotations/issues/1165) Clean injected View fields in `Fragment#onDestroyView()`
