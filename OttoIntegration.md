@@ -3,11 +3,12 @@
 ## Integrating Otto and AndroidAnnotations
 
   1. [Add AndroidAnnotations](GettingStarted) to your project.
-  2. [Add `otto`](http://square.github.io/otto/#download) to your project.
-  3. Create a `singleton` class for the bus that can be injected with AA using the `@EBean` annotation.  
-  4. Create the event class that will transit through the bus.
-  5. Post a new event to the bus: `bus.post( ...)`
-  6. Use `@Subscribe` annotation to get the published events.
+  2. Add the [`otto` AA plugin](https://github.com/excilys/androidannotations/wiki/Building-Project-Gradle#adding-more-aa-plugins) to your project
+  3. [Add `otto`](http://square.github.io/otto/#download) to your project.
+  4. Create a `singleton` class for the bus that can be injected with AA using the `@EBean` annotation.  
+  5. Create the event class that will transit through the bus.
+  6. Post a new event to the bus: `bus.post( ...)`
+  7. Use `@Subscribe` annotation to get the published events.
 
 The following code (taken from the [CleanAndroidCode](https://github.com/pyricau/CleanAndroidCode)) shows you how an `Activity` notifies its `Fragment` that the title has been updated.
 
