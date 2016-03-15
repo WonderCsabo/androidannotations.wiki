@@ -42,6 +42,28 @@ Make sure your project is built at least with Java 1.6:
 </build>
 ```
 
+## Adding more AA plugins
+
+If you are using AA plugins, you can add those dependencies in this way:
+
+```xml
+<dependencies>
+        <!-- [...] -->
+	<dependency>
+		<groupId>org.androidannotations</groupId>
+		<artifactId>{plugin-name}</artifactId>
+		<version>XXX</version>
+		<scope>provided</scope>
+	</dependency>
+	<dependency>
+		<groupId>org.androidannotations</groupId>
+		<artifactId>{plugin-name}-api</artifactId>
+		<version>XXX</version>
+	</dependency>
+</dependencies>
+```
+Substitute `{plugin-name}` with the real name of the plugin what you want to add.
+
 ## Next steps
 
 * Configure [[IntelliJ + Maven|Maven-IntelliJIDEA]]
