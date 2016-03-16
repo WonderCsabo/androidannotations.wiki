@@ -145,6 +145,6 @@ Some usage examples of `@EditorAction` annotation:
   }
 ```
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
-As of AndroidAnnotations 4.0 any subclass of `TextView` can be passed to the methods (eg. `EditText`).
+As of AndroidAnnotations 4.0.0 any subclass of `TextView` can be passed to the methods (eg. `EditText`).

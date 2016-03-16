@@ -58,7 +58,7 @@ public class MyActivity extends Activity {
 
 ## Inject Menu
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 With `@InjectMenu` you can inject the Fragment's or the Activity's `Menu` object. 
 
@@ -78,7 +78,7 @@ public class MyActivity extends Activity {
 
 
 ### Method based injection
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 ```java
 @EActivity

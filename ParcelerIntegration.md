@@ -1,6 +1,6 @@
 #Integrating Parceler and AndroidAnnotations
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 [Parceler](https://github.com/johncarl81/parceler/) is an annotation processor which generates implementation of the `Parcelable` interface, thus removes tons of boilerplate code.
 

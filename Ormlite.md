@@ -30,7 +30,7 @@ public class MyActivity extends Activity {
 
 
 ### Method based injection
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 ```java
 @EActivity
@@ -47,7 +47,7 @@ public class MyActivity extends Activity {
 
 The `@OrmLiteDao` annotation can be used from within [all enhanced components](Cookbook#enhanced-components).
 
-> Before AndroidAnnotations **4.0**
+> Before AndroidAnnotations **4.0.0**
 
 In earlier versions of AndroidAnnotations `@OrmLiteDao` had `model` as second mandatory attribute. It was required to point to the model class that the DAO relates to. It should match the type of the first generic parameter of your [Dao](http://ormlite.com/javadoc/ormlite-core/com/j256/ormlite/dao/Dao.html)
 

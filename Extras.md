@@ -34,7 +34,7 @@ public class MyActivity extends Activity {
 
 
 ### Method based injection
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 ```java
 @EActivity
@@ -85,9 +85,9 @@ public class MyActivity extends Activity {
 
 When a method annotated with `@AfterExtras` is present in the activity, we override the `onNewIntent()` method to call `setIntent()`. 
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
-**WARNING:** Starting with Android Annotations 4.0 we no longer override `onNewIntent()` and you have to override it by yourself if needed.
+**WARNING:** Starting with Android Annotations 4.0.0 we no longer override `onNewIntent()` and you have to override it by yourself if needed.
 
 
 ## Executing code after extras injection

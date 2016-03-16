@@ -58,7 +58,7 @@ public class SettingsActivity extends PreferenceActivity {
 
 
 ### Method based injection
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 ```java
 @EActivity
@@ -121,9 +121,9 @@ void preferenceChangeIntParameter(Preference preference, int newValue) {
 }
 ```
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
-As of AndroidAnnotations 4.0 any subclass of `Preference` can be passed to the methods (eg. `ListPreference`).
+As of AndroidAnnotations 4.0.0 any subclass of `Preference` can be passed to the methods (eg. `ListPreference`).
 
 
 ## @PreferenceClick
@@ -148,9 +148,9 @@ void myPrefPreferenceClicked(Preference preference) {
 }
 ```
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
-As of AndroidAnnotations 4.0 any subclass of `Preference` can be passed to the methods (eg. `ListPreference`).
+As of AndroidAnnotations 4.0.0 any subclass of `Preference` can be passed to the methods (eg. `ListPreference`).
 
 ## @PreferenceHeaders
 

@@ -131,7 +131,7 @@ Here is the list of other supported resource annotations:
 
 
 ### Method based injection
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 This works for all of the previously mentioned `@*Res` annotations.
 

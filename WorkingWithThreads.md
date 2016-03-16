@@ -114,7 +114,7 @@ void runInSameThreadIfOnUiThread() {
 
 ### Id
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 If you want to cancel a UI thread task, you can use the `id` field. Every task could then be cancelled by `UiThreadExecutor.cancelAll("id");`:
 ```java

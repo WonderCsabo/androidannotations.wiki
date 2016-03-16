@@ -31,7 +31,7 @@ public class LoaderFragment extends Fragment {
 
 ## @IgnoreWhen
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 When used standalone in an [[@EFragment|Enhance-Fragments]] or in conjunction with the [[@UiThread|WorkingWithThreads#uithread]] or [[@Background|WorkingWithThreads#background]] annotations, the annotated method will be wrapped in an 'if attached' block such that no code will be executed if the [[@EFragment|Enhance-Fragments]] is no longer bound to its parent activity or the [[@EFragment|Enhance-Fragments]] views are destroyed
 
@@ -62,7 +62,7 @@ public class LoaderFragment extends Fragment {
 
 ### State
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 AndroidAnnotations currently support two states for ignoring execution:
 

@@ -35,9 +35,9 @@ void handlesTwoButtons() {
 }
 ```
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
-As of AndroidAnnotations 4.0 any subclass of `View` can be passed to the methods (eg. `Button`).
+As of AndroidAnnotations 4.0.0 any subclass of `View` can be passed to the methods (eg. `Button`).
 
 
 ## Other events

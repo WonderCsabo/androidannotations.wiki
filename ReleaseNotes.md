@@ -2,11 +2,11 @@ Thanks a lot to all the [contributors](https://github.com/excilys/androidannotat
 
 Releases are available as [standalone jars](Download) or via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 
-<h2>Latest stable release : 4.0 <a href="#wiki-4.0" name="4.0">#</a></h2>
+<h2>Latest stable release : 4.0.0 <a href="#wiki-4.0.0" name="4.0.0">#</a></h2>
 
 Released on March 15, 2016
 
-After updating, please consult the [**migration guide**](https://github.com/excilys/androidannotations/wiki/4.0-migration-guide).
+After updating, please consult the [**migration guide**](https://github.com/excilys/androidannotations/wiki/4.0.0-migration-guide).
 
 ### Breaking changes
 * [#1480](https://github.com/excilys/androidannotations/issues/1480) Modularize library and enable writing plugins

@@ -82,7 +82,7 @@ You can easily pass [options](http://developer.android.com/reference/android/app
 ```java
 MyListActivity_.intent(context).withOptions(bundle).start();
 ```
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 Activity [transition animations](http://developer.android.com/reference/android/app/Activity.html#overridePendingTransition(int, int)) can be added using the fluent intent builder.
 ```java

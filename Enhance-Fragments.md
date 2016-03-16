@@ -177,7 +177,7 @@ public class MyFragmentActivity extends FragmentActivity {
 
 
 ### Method based injection
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 ```java
 @EActivity(R.layout.fragments)

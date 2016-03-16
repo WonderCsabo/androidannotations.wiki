@@ -1,4 +1,4 @@
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 ## @PageScrollStateChanged
 

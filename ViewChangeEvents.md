@@ -29,9 +29,9 @@ void focusChangedOnHelloTextView() {
 }
 ```
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
-As of AndroidAnnotations 4.0 any subclass of `View` can be passed to the methods (eg. `EditText`).
+As of AndroidAnnotations 4.0.0 any subclass of `View` can be passed to the methods (eg. `EditText`).
 
 ## @CheckedChange
 
@@ -62,6 +62,6 @@ void checkedChangedOnHelloCheckBox() {
 }
 ```
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
-As of AndroidAnnotations 4.0 any subclass of `CompoundButton` can be passed to the methods (eg. `CheckBox`).
+As of AndroidAnnotations 4.0.0 any subclass of `CompoundButton` can be passed to the methods (eg. `CheckBox`).

@@ -12,7 +12,7 @@ You should also read the Spring Android [RestTemplate Module Documentation](http
 
 From this release, you can use *Spring for Android* version *2.0*. Only *1.0* can be used with older AndroidAnnotations releases.
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 Since this release AA is modularized, and the REST functionality can be found in a plugin. To use the annotations listed below, you must [add the `rest-spring` plugin](https://github.com/excilys/androidannotations/wiki/Building-Project-Gradle#adding-more-aa-plugins) your project.
 
@@ -137,7 +137,7 @@ public interface MyRestClient {
 
 ## ResponseErrorHandler
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 You can also set the `ResponseErrorHandler` of your choice. Just as for `RequestFactory`, you can inject an [`@EBean`](Enhance custom classes) response error handler or a simple response error handler class which has no-argument constructor.
 
@@ -244,7 +244,7 @@ public interface MyRestClient {
 
 ### @Path annotation
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 You can annotate your method parameters with the `@Path` annotation, to explicitly mark them as path variables. You **MUST** add the corresponding placeholder in the URL. You can also set a different URL variable name than the method parameter name, by using the `@Path` annotation parameter.
 ```java
@@ -292,7 +292,7 @@ ResponseEntity<Event> getEvents(@Path String location, @Path int year);
 
 ### @Body 
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 This annotation can be used to add a http message body parameter to the request from a method parameter. This annotation only can be used with a method which be annotated with `@Post`, `@Put`, `@Delete` or `@Patch`. Only one `@Body` parameter is acceptable in the method.
 
@@ -310,7 +310,7 @@ public interface RestClient {
 
 ### @Field
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 This annotation can be used to add a form-encoded parameter to the request from a method parameter. The annotation value should be the name of the form-encoded parameter, if not specified, the method parameter name will be used as the name of the form-encoded parameter. This annotation only can be used with a method which be annotated with `@Post`, `@Put` or `@Patch`. To use this annotation, you must add `FormHttpMessageConverter` to the list of converters.
 ```java
@@ -327,7 +327,7 @@ public interface RestClient {
 
 ### @Part
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 This annotation can be used to add a multi-part parameter to the request from a method parameter. The annotation value should be the name of the multi-part parameter, if not specified, the method parameter name will be used as the name of the multi-part parameter. This annotation only can be used with a method which be annotated with `@Post`, `@Put` or `@Patch`. To use this annotation, you must add `FormHttpMessageConverter` to the list of converters. 
 ```java
@@ -587,7 +587,7 @@ In this example your code should call `setHeader("myHeader", "My Value")` before
 
 ## @Header / Headers
 
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 You can add static headers to your requests by annotating them with the `@Headers`. If you just want to add one header, you can use `@Header` instead.
 
@@ -757,7 +757,7 @@ public class MyActivity extends Activity {
 
 
 ### Method based injection
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 ```java
 @EActivity

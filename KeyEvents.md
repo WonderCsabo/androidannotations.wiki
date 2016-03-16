@@ -1,4 +1,4 @@
-> Since AndroidAnnotations **4.0**
+> Since AndroidAnnotations **4.0.0**
 
 You can easily handle the four key events in an enhanced class which implements the `KeyEvent.Callback` interface. For some possible classes read the [`KeyEvent.Callback`](http://developer.android.com/reference/android/view/KeyEvent.Callback.html) documentation.
 
