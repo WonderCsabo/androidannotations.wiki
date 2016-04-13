@@ -80,6 +80,12 @@ The `FileAppender` is used by default, since it is useful to see historically wh
 
 Indicates that the project is an Android [library project](https://github.com/excilys/androidannotations/wiki/Library-projects). The default value is `false`.
 
+## encoding
+
+> **Type:** String
+
+Controls which encoding is used for generated source files. By default UTF-8 is used. The encoding must be specified in a format what [`Charset.forName()`](https://docs.oracle.com/javase/7/docs/api/java/nio/charset/Charset.html#forName(java.lang.String)) accepts.
+
 # How to use options
 
 You should first check the [configuration](https://github.com/DayS/androidannotations/wiki/Configuration) page to verify your configuration is fine according to your build tool and IDE. Then, please follow one of these instructions to customize annotation processing.
