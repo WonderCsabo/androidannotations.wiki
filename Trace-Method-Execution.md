@@ -4,6 +4,8 @@ The `@Trace` annotation allows you to trace the execution of a method by writing
 
 The method must not be private.
 
+You **must** [enable tracing in the processing options](https://github.com/excilys/androidannotations/wiki/CustomizeAnnotationProcessing#trace), otherwise tracing code will not be generated!
+
 Usage examples:
 
 ```java
@@ -49,10 +51,3 @@ void doWork() {
 W/CustomTag(  533): Entering [void doWork() ]
 W/CustomTag(  533): Exiting [void doWork() ], duration in ms: 1001
 ```
-
-You can disable `@Trace` related code at compile by passing an option to the annotation processor when javac is invoked : 
-`javac -Atrace=false ...`
-
-It can also be added in Eclipse as an annotation processor parameter, in **Project Properties** > **Java Compiler** > **Annotation Processing** > **Processor options** > **New** with **key** `trace` and **value** `false`.
-
-You can read more information [here](https://github.com/excilys/androidannotations/wiki/CustomizeAnnotationProcessing) about how to customize annotation processing in other IDEs and build tools.
