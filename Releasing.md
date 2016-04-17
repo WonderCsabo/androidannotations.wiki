@@ -14,12 +14,7 @@ This page is addressed to **AndroidAnnotations** developers. It documents the st
   http://maven.apache.org/xsd/settings-1.0.0.xsd">
   <servers>
     <server>
-      <id>sonatype-nexus-snapshots</id>
-      <username>USERNAME</username>
-      <password>PASSWORD</password>
-    </server>
-    <server>
-      <id>sonatype-nexus-staging</id>
+      <id>ossrh</id>
       <username>USERNAME</username>
       <password>PASSWORD</password>
     </server>
