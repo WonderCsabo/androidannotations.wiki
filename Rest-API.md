@@ -335,10 +335,10 @@ This annotation can be used to add a multi-part parameter to the request from a 
 public interface RestClient {
 
        @Post("/events/{id}")
-       EventList addEvent(@Path String id, @Part FileResource image);
+       EventList addEvent(@Path String id, @Part FileSystemResource image);
 
        @Post("/events/{id}")
-       EventList addEvent(@Path String id, @Part("eventImage") FileResource image);
+       EventList addEvent(@Path String id, @Part("eventImage") FileSystemResource image);
 }
 ```
 
