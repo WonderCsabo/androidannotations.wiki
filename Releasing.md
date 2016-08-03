@@ -46,6 +46,7 @@ Then you need to close and release the staging repository on [Sonatype Nexus OSS
   * Update the **RoboGuiceExample** project with the new **AndroidAnnotations** snapshot version number : update the version in the build.gradle file.
   * Update the **Maven** project with the new **AndroidAnnotations** snapshot version number: update the version in the POM.
   * Update the **Gradle** project with the new **AndroidAnnotations** snapshot version number: update the version in the build.gradle file.
+  * Update the **Kotlin** project with the new **AndroidAnnotations** snapshot version number: update the version in the build.gradle file.
   * Update the [Release Notes](ReleaseNotes) wiki page with this release notes (new features, bug fixes, etc)
   * Update the [sidebar](https://github.com/excilys/androidannotations/wiki/_Sidebar/_edit)
   * Listing the contributors on a release:
