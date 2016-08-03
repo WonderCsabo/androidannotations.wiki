@@ -2,6 +2,38 @@ Thanks a lot to all the [contributors](https://github.com/excilys/androidannotat
 
 Releases are available via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 
+<h2>Latest stable release : 4.1.0 <a href="#wiki-4.1.0" name="4.1.0">#</a></h2>
+
+Released on 4 August, 2016
+
+### Main changes
+* [#1749](https://github.com/excilys/androidannotations/issues/1749) Add an option to specify the encoding that should be used for generated classes (defaults to UTF-8)
+* [#1799](https://github.com/excilys/androidannotations/issues/1799) Add system services for Android API 23 and 24
+* [#1830](https://github.com/excilys/androidannotations/issues/1830) `@Receiver` support for `@EView` and `@EViewGroup`
+
+### Minor changes
+* [#1822](https://github.com/excilys/androidannotations/issues/1822) Update JavaDoc of `@Get`
+* [#1823](https://github.com/excilys/androidannotations/issues/1823) Update JavaDoc of `@Post`
+* [#1824](https://github.com/excilys/androidannotations/issues/1824) Update JavaDoc of `@ItemSelect`
+
+### Bug fixes
+* [#1736](https://github.com/excilys/androidannotations/issues/1736) Fix generation when using ResponseEntity<T> as return type
+* [#1782](https://github.com/excilys/androidannotations/issues/1782) Fix handling of options that enable/disable the processing of some annotations
+* [#1784](https://github.com/excilys/androidannotations/issues/1784) Ensure that generated log tags do not exceed 23 characters
+* [#1785](https://github.com/excilys/androidannotations/issues/1785) Cast views to the required type when adding callbacks
+* [#1786](https://github.com/excilys/androidannotations/issues/1786) Fix detection of cookies when they have the same prefix
+* [#1801](https://github.com/excilys/androidannotations/issues/1801) Fix validation for method injection when the annotation is used on a method with no parameters
+* [#1803](https://github.com/excilys/androidannotations/issues/1803) Fix serial execution of `@Background` tasks
+* [#1825](https://github.com/excilys/androidannotations/issues/1825) Fix view id inference for `@EditorAction`
+
+### Contributors
+* Csaba Kozák [@WonderCsabo](https://github.com/excilys/androidannotations/commits?author=WonderCsabo)
+* Kay-Uwe Janssen [@dodgex](https://github.com/excilys/androidannotations/commits?author=dodgex)
+* Péter Simon [@simopete](https://github.com/excilys/androidannotations/commits?author=simopete)
+* Luke Sleeman [@lukesleeman](https://github.com/excilys/androidannotations/commits?author=lukesleeman)
+* [@rom1v](https://github.com/excilys/androidannotations/commits?author=rom1v)
+
+
 <h2>Latest stable release : 4.0.0 <a href="#wiki-4.0.0" name="4.0.0">#</a></h2>
 
 Released on March 15, 2016
@@ -33,7 +65,7 @@ After updating, please consult the [**migration guide**](https://github.com/exci
 * [#1587](https://github.com/excilys/androidannotations/issues/1587) Add `@Patch` for `@Rest`
 * [#1635](https://github.com/excilys/androidannotations/issues/1635) Add `@PageChange`
 * [#1664](https://github.com/excilys/androidannotations/issues/1664) Add `@IgnoreWhen` and remove `@IgnoreWhenDetached`
- 
+
 ### Minor changes
 
 * [#1419](https://github.com/excilys/androidannotations/issues/1419) Do not add extra block in @Rest methods
@@ -124,7 +156,7 @@ Released on May 9, 2015
 
 ### Minor changes
 * [#1399](https://github.com/excilys/androidannotations/pull/1399) Support more parameter types (`Float`, `Integer`, `Long`) in [`@PreferenceChange`](PreferenceHelpers#preferencechange) annotated methods, parse `String` `newValue` param into desired `Number`
-* [#1397](https://github.com/excilys/androidannotations/pull/1397) Allow  `android.support.v4.preference.PreferenceFragment` with 
+* [#1397](https://github.com/excilys/androidannotations/pull/1397) Allow  `android.support.v4.preference.PreferenceFragment` with
 [`@PreferenceScreen`](PreferenceHelpers#preferencescreen)
 
 ### Bug fixes
