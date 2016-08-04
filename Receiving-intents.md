@@ -14,7 +14,7 @@ public class MyActivity extends Activity {
 }
 ````
 
-The `@Receiver` annotation supports [activities](Enhance-activities), [fragments](Enhance-Fragments) and [services](Enhance-services) (and [intent services](Enhance-IntentServices)).
+The `@Receiver` annotation supports [activities](Enhance-activities), [fragments](Enhance-Fragments), [services](Enhance-services) and [views](Enhance-custom-views) (and [intent services](Enhance-IntentServices)).
 
 ## Parameters
 > Before AndroidAnnotations **3.2**
@@ -82,6 +82,7 @@ The following table lists the values for `registerAt`, when the registration/der
         <th>Activity</th>
         <th>Fragment</th>
         <th>Service</th>
+        <th>View</th>
     </tr>
     <tr>
         <th>OnCreateOnDestroy</th>
@@ -90,6 +91,7 @@ The following table lists the values for `registerAt`, when the registration/der
         <td>x</td>
         <td>x</td>
         <td>x</td>
+        <td></td>
     </tr>	
     <tr>
         <th>OnStartOnStop</th>
@@ -97,6 +99,7 @@ The following table lists the values for `registerAt`, when the registration/der
         <td>onStop</td>
         <td>x</td>
         <td>x</td>
+        <td></td>
         <td></td>
     </tr>		
     <tr>
@@ -106,16 +109,19 @@ The following table lists the values for `registerAt`, when the registration/der
         <td>x</td>
         <td>x</td>
         <td></td>
+        <td></td>
     </tr>	
     <tr>
         <th>OnAttachOnDetach</th>
-        <td>onAttach</td>
-        <td>onDetach</td>
+        <td>onAttach*</td>
+        <td>onDetach*</td>
         <td></td>
         <td>x</td>
         <td></td>
+        <td>x</div></td>
     </tr>
 </table>
+*: If you use `@Receiver` in `@EView` or in `@EViewGroup` it will register in `onAttachedToWindow` and unregister in `onDetachedFromWindow` method. 
 
 Here an example of code.
 
