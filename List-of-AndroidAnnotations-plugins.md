@@ -1,0 +1,1 @@
+* [Green Annotations](https://github.com/tmtron/green-annotations) - An Android Annotations plugin to support Green Robot.
