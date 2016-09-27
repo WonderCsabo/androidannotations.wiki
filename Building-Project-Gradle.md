@@ -31,9 +31,6 @@ dependencies {
 
 apt {
     arguments {
-        androidManifestFile variant.outputs[0]?.processResources?.manifestFile
-        // if you have multiple outputs (when using splits), you may want to have other index than 0
-
         // you should set your package name here if you are using different application IDs
         // resourcePackageName "your.package.name"
 
