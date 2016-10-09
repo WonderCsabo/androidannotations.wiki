@@ -12,9 +12,9 @@ Since this release RoboGuice 3 and newer is only supported.
 
 > Since AndroidAnnotations **4.0.0**
 
-The RoboGuice integration is now split into an AA plugin. To use this functionality, you must [add the `roboguice` plugin](https://github.com/excilys/androidannotations/wiki/Building-Project-Gradle#adding-more-aa-plugins) to your project.
+The RoboGuice integration is now split into an AA plugin. To use this functionality, you must [add the `roboguice` plugin](https://github.com/androidannotations/androidannotations/wiki/Building-Project-Gradle#adding-more-aa-plugins) to your project.
 
-[![Android Annotations Logo](https://github.com/excilys/androidannotations/wiki/img/aa-logo.png)](https://github.com/excilys/androidannotations/wiki/GettingStarted) | [![Roboguice Logo](http://roboguice.googlecode.com/files/roboguice.png)](http://code.google.com/p/roboguice) |
+[![Android Annotations Logo](https://github.com/androidannotations/androidannotations/wiki/img/aa-logo.png)](https://github.com/androidannotations/androidannotations/wiki/GettingStarted) | [![Roboguice Logo](http://roboguice.googlecode.com/files/roboguice.png)](http://code.google.com/p/roboguice) |
 ---|---------------|
 
 ## Integrating RoboGuice and AndroidAnnotations
@@ -22,7 +22,7 @@ The RoboGuice integration is now split into an AA plugin. To use this functional
   1. [Add AndroidAnnotations](GettingStarted) to your project.
   2. [Add RoboGuice](https://github.com/roboguice/roboguice/wiki) to your project.
   3. Instead of having activities that inherit from `RoboActivity`, simply annotate them with `@RoboGuice`.
-  4. Looking for a working example ? Have a look [RoboGuiceExample](https://github.com/excilys/androidannotations/tree/develop/examples/RoboGuiceExample)!
+  4. Looking for a working example ? Have a look [RoboGuiceExample](https://github.com/androidannotations/androidannotations/tree/develop/examples/RoboGuiceExample)!
 ```java
 @EActivity(R.layout.main)
 @RoboGuice({AstroListener.class, AnotherListener.class})

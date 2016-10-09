@@ -220,9 +220,9 @@ public class MyClass {
 ```
 
 ### Warning
-> If the parent and child classes have `@AfterViews`, `@AfterInject` or `@AfterExtras` annotated methods with the same name, the generated code will be buggy. See [issue #591](https://github.com/excilys/androidannotations/issues/591) for more details.
+> If the parent and child classes have `@AfterViews`, `@AfterInject` or `@AfterExtras` annotated methods with the same name, the generated code will be buggy. See [issue #591](https://github.com/androidannotations/androidannotations/issues/591) for more details.
 
-> Also, while there is a guaranteed order about when we call `@AfterViews`, `-Inject` or `-Extras` annotated methods, there is no guaranteed order for calling each of the methods with the same `@AfterXXX` annotation (see [issue #810](https://github.com/excilys/androidannotations/issues/810)).
+> Also, while there is a guaranteed order about when we call `@AfterViews`, `-Inject` or `-Extras` annotated methods, there is no guaranteed order for calling each of the methods with the same `@AfterXXX` annotation (see [issue #810](https://github.com/androidannotations/androidannotations/issues/810)).
 
 > Details about when the methods with one of those annotations are called you can find [[here|@AfterXXX call order]].
 

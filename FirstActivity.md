@@ -82,6 +82,6 @@ If this doesn't fit your project structure, you can specify the absolute path to
 
 * With **javac**, just pass the following option: `-AandroidManifestFile=/path/to/AndroidManifest.xml`
 * With **Eclipse**, go to `Properties > Java Compiler > Annotation Processing` and add an entry to `Processor options`.
-* For other build systems and IDEs, consult the [customization page](https://github.com/excilys/androidannotations/wiki/CustomizeAnnotationProcessing).
+* For other build systems and IDEs, consult the [customization page](https://github.com/androidannotations/androidannotations/wiki/CustomizeAnnotationProcessing).
 
 >To learn more about what you can do with **AndroidAnnotations**, read the [[Cookbook|Cookbook]] and the list of [[available annotations|AvailableAnnotations]]

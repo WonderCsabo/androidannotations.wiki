@@ -29,4 +29,4 @@ public class MyListActivity extends ListActivity {
 }
 ```
 
-Also see how to [start an annotated activity](https://github.com/excilys/androidannotations/wiki/HowItWorks#starting-an-annotated-activity).
+Also see how to [start an annotated activity](https://github.com/androidannotations/androidannotations/wiki/HowItWorks#starting-an-annotated-activity).

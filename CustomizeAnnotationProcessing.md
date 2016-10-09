@@ -54,7 +54,7 @@ By default, AA uses two appenders : `FileAppender` and `MessagerAppender`. The f
 
 > **Type:** boolean
 
-The `FileAppender` is used by default, since it is useful to see historically what happened if the processing crashed or bad code got generated. Unfortunately in some cases this file can cause file locking [problems](https://github.com/excilys/androidannotations/issues/961), so this parameter offers a way to disable it.
+The `FileAppender` is used by default, since it is useful to see historically what happened if the processing crashed or bad code got generated. Unfortunately in some cases this file can cause file locking [problems](https://github.com/androidannotations/androidannotations/issues/961), so this parameter offers a way to disable it.
 
 ## threadControl
 
@@ -78,7 +78,7 @@ The `FileAppender` is used by default, since it is useful to see historically wh
 
 > **Type:** boolean
 
-Indicates that the project is an Android [library project](https://github.com/excilys/androidannotations/wiki/Library-projects). The default value is `false`.
+Indicates that the project is an Android [library project](https://github.com/androidannotations/androidannotations/wiki/Library-projects). The default value is `false`.
 
 ## encoding
 

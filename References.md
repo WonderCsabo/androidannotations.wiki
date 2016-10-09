@@ -53,7 +53,7 @@
 
     > What an awesome library. So many features are just at fingertips. I [...] find AA indispensable for all future development. [...] Using AA is like having an extra team member.
 
-* funk78 in [an issue](https://github.com/excilys/androidannotations/issues/26#issuecomment-4612034)
+* funk78 in [an issue](https://github.com/androidannotations/androidannotations/issues/26#issuecomment-4612034)
 
     > That was one point when i started AA where i said WOW that it wouldnt let me make mistakes and brainfuck myself like a jboss installation does
 

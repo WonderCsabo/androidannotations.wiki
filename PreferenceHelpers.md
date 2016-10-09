@@ -25,7 +25,7 @@ public class SettingsActivity extends PreferenceActivity {
 }
 ```
 
-Please note if you are also using `@ViewById` and `@AfterViews`, you may have to guard for `null`. Refer to [this](https://github.com/excilys/androidannotations/issues/1574#issuecomment-148840535) thread for more information. 
+Please note if you are also using `@ViewById` and `@AfterViews`, you may have to guard for `null`. Refer to [this](https://github.com/androidannotations/androidannotations/issues/1574#issuecomment-148840535) thread for more information. 
 > Since AndroidAnnotations **3.3.1**
 
 `@PreferenceScreen` can be also used on [`android.support.v4.PreferenceFragment`](https://github.com/kolavar/android-support-v4-preferencefragment) and [`com.github.machinarius.preferencefragment.PreferenceFragment`](https://github.com/Machinarius/PreferenceFragment-Compat). Please note these are not official Android classes, but unfortunately `PreferenceFragment` is not yet available in the official Support Library.

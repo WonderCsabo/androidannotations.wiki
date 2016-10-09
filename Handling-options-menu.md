@@ -54,7 +54,7 @@ public class MyActivity extends Activity {
 
 `@OptionsMenuItem` can be used to inject a MenuItem in an attribute.
 
-**Be careful** : Injected menu items can't be used in `@AfterInject` nor `@AfterViews` annotated methods, because of Android activity lifecycle. More information are [available here](https://github.com/excilys/androidannotations/pull/567#issuecomment-23622188).
+**Be careful** : Injected menu items can't be used in `@AfterInject` nor `@AfterViews` annotated methods, because of Android activity lifecycle. More information are [available here](https://github.com/androidannotations/androidannotations/pull/567#issuecomment-23622188).
 
 ## Inject Menu
 

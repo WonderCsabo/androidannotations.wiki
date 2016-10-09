@@ -69,7 +69,7 @@ You can also use the `startActivityForResult()` equivalent:
 ```java
 MyListActivity_.intent(context).startForResult(REQUEST_CODE);
 ```
-Note that you can use the [@OnActivityResult](https://github.com/excilys/androidannotations/wiki/OnActivityResult) annotation to get result code and extra value.
+Note that you can use the [@OnActivityResult](https://github.com/androidannotations/androidannotations/wiki/OnActivityResult) annotation to get result code and extra value.
 
 ```java
 @OnActivityResult(REQUEST_CODE)

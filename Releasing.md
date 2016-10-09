@@ -48,7 +48,7 @@ Then you need to close and release the staging repository on [Sonatype Nexus OSS
   * Update the **Gradle** project with the new **AndroidAnnotations** snapshot version number: update the version in the build.gradle file.
   * Update the **Kotlin** project with the new **AndroidAnnotations** snapshot version number: update the version in the build.gradle file.
   * Update the [Release Notes](ReleaseNotes) wiki page with this release notes (new features, bug fixes, etc)
-  * Update the [sidebar](https://github.com/excilys/androidannotations/wiki/_Sidebar/_edit)
+  * Update the [sidebar](https://github.com/androidannotations/androidannotations/wiki/_Sidebar/_edit)
   * Listing the contributors on a release:
 ```bash
 git log --format='%aN <%aE>' androidannotations-2.6...develop | awk '{arr[$0]++} END{for (i in arr){print arr[i], i;}}' | sort -rn

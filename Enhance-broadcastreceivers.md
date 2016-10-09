@@ -63,7 +63,7 @@ public class MyIntentService extends BroadcastReceiver {
 ```
 > Since AndroidAnnotations **3.3**
 
-**Note:** Since [`BroadcastReceiver#onReceive`](http://developer.android.com/reference/android/content/BroadcastReceiver.html#onReceive%28android.content.Context,%20android.content.Intent%29) is abstract, you have to add an empty implementation. For convenience, we provide the [`AbstractBroadcastReceiver`](https://github.com/excilys/androidannotations/blob/develop/AndroidAnnotations/androidannotations-api/src/main/java/org/androidannotations/api/support/content/AbstractBroadcastReceiver.java) class, which implements that method, so you do not have to do in your actual class if you derive it. 
+**Note:** Since [`BroadcastReceiver#onReceive`](http://developer.android.com/reference/android/content/BroadcastReceiver.html#onReceive%28android.content.Context,%20android.content.Intent%29) is abstract, you have to add an empty implementation. For convenience, we provide the [`AbstractBroadcastReceiver`](https://github.com/androidannotations/androidannotations/blob/develop/AndroidAnnotations/androidannotations-api/src/main/java/org/androidannotations/api/support/content/AbstractBroadcastReceiver.java) class, which implements that method, so you do not have to do in your actual class if you derive it. 
 
 **Note:** You can now pass multiple actions that should be handled by using the value of `@ReceiverAction`.
 ```java 

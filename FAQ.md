@@ -86,7 +86,7 @@ If you still have the error, there is a kind of magical trick which triggers a b
 * Click on `Apply`, accept the rebuild
 * Then change the value back to `.apt_generated`, and `Apply` / rebuild again.
 
-If it still does not work (doh!), please consider creating [an issue](https://github.com/excilys/androidannotations/issues).
+If it still does not work (doh!), please consider creating [an issue](https://github.com/androidannotations/androidannotations/issues).
 
 ↑[Back to top](#wiki-general-questions)
 
@@ -96,7 +96,7 @@ If it still does not work (doh!), please consider creating [an issue](https://gi
 
 Be careful that you have used the good jar for annotation processing: `androidannotations-X.X.X.jar`, not `androidannotations-api-X.X.X.jar`.
 
-See [old issue #89](http://code.google.com/p/androidannotations/issues/detail?id=89) for details. If that doesn't solve your issue, please [create one](https://github.com/excilys/androidannotations/issues).
+See [old issue #89](http://code.google.com/p/androidannotations/issues/detail?id=89) for details. If that doesn't solve your issue, please [create one](https://github.com/androidannotations/androidannotations/issues).
 
 ↑[Back to top](#wiki-general-questions)
 
@@ -110,7 +110,7 @@ AndroidAnnotations is a Java annotation processor, and Scala does not seem to su
 
 > In Eclipse, when I open my project or when a do a "Project > Clean", I always get a "The import XX_ cannot be resolved" error in some classes.
 
-This is a [known Eclipse bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=387956), and we hope it will be fixed at some point. It has also been reported in AndroidAnnotations issues ([#257](https://github.com/excilys/androidannotations/issues/257)).
+This is a [known Eclipse bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=387956), and we hope it will be fixed at some point. It has also been reported in AndroidAnnotations issues ([#257](https://github.com/androidannotations/androidannotations/issues/257)).
 
 The source of the problem lies in the import of the generated class. An error shows up if you use annotations with imported constants in the same class. E.g. `@EActivity(R.layout.someLayout)` or `@ViewById(R.id.someId)`.
 
@@ -144,7 +144,7 @@ You can fix it by :
 
 In Eclipse if you add AspectJ to your Android project, it may change a builder in the project configuration.
 
-As explained in issue [#507](https://github.com/excilys/androidannotations/issues/507), please check your `.project` file in the project's root folder and check the list of builders.
+As explained in issue [#507](https://github.com/androidannotations/androidannotations/issues/507), please check your `.project` file in the project's root folder and check the list of builders.
 Replace the build command `org.eclipse.ajdt.core.ajbuilder` to `org.eclipse.jdt.core.javabuilder` and remove the nature `org.eclipse.ajdt.ui.ajnature`. Refresh your project and it should work.
 
 ↑[Back to top](#wiki-tech-questions)
@@ -152,13 +152,13 @@ Replace the build command `org.eclipse.ajdt.core.ajbuilder` to `org.eclipse.jdt.
 ### <a href="#wiki-adt22" name="adt22">Q</a> I updated to ADT 22 and my classes aren't found at runtime
 
 Since ADT 22, there are some [important changes](http://developer.android.com/tools/sdk/tools-notes.html) like a new "Android Private Librairies" in the build path which is unchecked by default. So AA-API appeared to be missing. Just check this case and everything should works.
-See issue [#592](https://github.com/excilys/androidannotations/issues/592) for more details.
+See issue [#592](https://github.com/androidannotations/androidannotations/issues/592) for more details.
 
 ↑[Back to top](#wiki-tech-questions)
 
 ### <a href="#wiki-invalidPackageFile" name="invalidPackageFile">Q</a> I updated to AA 3.0+ and I now have an "Invalid Package File" error
 
-This is a known issue of Dalvik due to the way it manage multiple interfaces inheritance. [An issue has been opened](https://code.google.com/p/android/issues/detail?id=22586) about this. You may have a class which implements too many interfaces. As said in the issue [#903](https://github.com/excilys/androidannotations/issues/903), AA 3.0+ add two extra interfaces on the generated class this bug may be thrown with no visible reason because of this. Sadly, we can't do much about this as we need theses extra interfaces to properly handle layout injection.
+This is a known issue of Dalvik due to the way it manage multiple interfaces inheritance. [An issue has been opened](https://code.google.com/p/android/issues/detail?id=22586) about this. You may have a class which implements too many interfaces. As said in the issue [#903](https://github.com/androidannotations/androidannotations/issues/903), AA 3.0+ add two extra interfaces on the generated class this bug may be thrown with no visible reason because of this. Sadly, we can't do much about this as we need theses extra interfaces to properly handle layout injection.
 
 ↑[Back to top](#wiki-tech-questions)
 

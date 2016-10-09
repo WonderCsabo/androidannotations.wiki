@@ -1,6 +1,6 @@
 ## Note
 * Please read the [[Configuration]] page first
-* Looking for an example? See [this project](https://github.com/excilys/androidannotations/tree/master/examples/gradle).
+* Looking for an example? See [this project](https://github.com/androidannotations/androidannotations/tree/master/examples/gradle).
 
 ## Importing your project into IntelliJ
 

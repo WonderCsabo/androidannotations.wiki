@@ -8,7 +8,7 @@ Prior to AndroidAnnotations `2.7`, you can still use it in a library project but
 
 * Specifying the layout will have to be done using setContentView in onCreate. View binding & injection still work even if you inject the layout manually.
 
-See this [thread](https://groups.google.com/d/topic/roboguice/qvY_GmZXtdg/discussion), this [ACRA issue](http://code.google.com/p/acra/issues/detail?id=85) and this [AA issue](https://github.com/excilys/androidannotations/issues/20) for more information.
+See this [thread](https://groups.google.com/d/topic/roboguice/qvY_GmZXtdg/discussion), this [ACRA issue](http://code.google.com/p/acra/issues/detail?id=85) and this [AA issue](https://github.com/androidannotations/androidannotations/issues/20) for more information.
 
 ## Referencing ids by name
 
@@ -34,4 +34,4 @@ public class MyActivity extends Activity {
 
 > Since AndroidAnnotations 4.0.0
 
-AndroidAnnotations tries to recognise library projects automatically by parsing the *project.properties* file. However this file is no longer present in modern Gradle or Maven projects. You can explicitely tell AA that the project is a library project by setting the [`library` annotation processing option](https://github.com/excilys/androidannotations/wiki/CustomizeAnnotationProcessing#library) to `true`.
+AndroidAnnotations tries to recognise library projects automatically by parsing the *project.properties* file. However this file is no longer present in modern Gradle or Maven projects. You can explicitely tell AA that the project is a library project by setting the [`library` annotation processing option](https://github.com/androidannotations/androidannotations/wiki/CustomizeAnnotationProcessing#library) to `true`.

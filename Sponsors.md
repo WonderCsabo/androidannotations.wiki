@@ -8,4 +8,4 @@ The core of the AndroidAnnotations team consists of current and former **eBusine
 * Make sure the AndroidAnnotations project will continue being actively developed
 * Demonstrate the company technical skills in Java and Android
 
-[![Supported by eBusiness Information (Excilys Group)](https://github.com/excilys/androidannotations/wiki/img/supportedbylogo.png)](http://www.ebusinessinformation.fr)
+[![Supported by eBusiness Information (Excilys Group)](https://github.com/androidannotations/androidannotations/wiki/img/supportedbylogo.png)](http://www.ebusinessinformation.fr)

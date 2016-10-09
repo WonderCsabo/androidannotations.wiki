@@ -4,7 +4,7 @@ The `@Trace` annotation allows you to trace the execution of a method by writing
 
 The method must not be private.
 
-You **must** [enable tracing in the processing options](https://github.com/excilys/androidannotations/wiki/CustomizeAnnotationProcessing#trace), otherwise tracing code will not be generated!
+You **must** [enable tracing in the processing options](https://github.com/androidannotations/androidannotations/wiki/CustomizeAnnotationProcessing#trace), otherwise tracing code will not be generated!
 
 Usage examples:
 

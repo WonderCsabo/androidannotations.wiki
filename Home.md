@@ -23,7 +23,7 @@ Using **Java annotations**, developers can show their **intent** and let Android
 * **Event binding**: annotate methods to handle events on views, **no more ugly anonymous listener classes**!
 * **REST client**: create a client interface, AndroidAnnotations generates the implementation.
 * **No magic**: As AndroidAnnotations generate subclasses at compile time, you can check the code to see how it works.
-* AndroidAnnotations provide those good things and even more for **less than 150kb**, without any runtime [perf impact](https://github.com/excilys/androidannotations/wiki/FAQ#wiki-perf-impact)!
+* AndroidAnnotations provide those good things and even more for **less than 150kb**, without any runtime [perf impact](https://github.com/androidannotations/androidannotations/wiki/FAQ#wiki-perf-impact)!
 
 ## Next step
 

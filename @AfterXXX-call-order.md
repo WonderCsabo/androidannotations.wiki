@@ -1,5 +1,5 @@
 ## Calls for method with the same @AfterXXX annotation
-The calling order of methods with the same annotation within a class cannot be guaranteed and you should NOT rely on it. If you want multiple methods be called in an ensured order, you should create one method that is annotated and use that to call the other methods in their desired order. If you have to deal with parent/child classes you could try [this](https://github.com/excilys/androidannotations/issues/810#issuecomment-31218529).
+The calling order of methods with the same annotation within a class cannot be guaranteed and you should NOT rely on it. If you want multiple methods be called in an ensured order, you should create one method that is annotated and use that to call the other methods in their desired order. If you have to deal with parent/child classes you could try [this](https://github.com/androidannotations/androidannotations/issues/810#issuecomment-31218529).
 
 #### Example
 ```java

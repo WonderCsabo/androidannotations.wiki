@@ -1,6 +1,6 @@
 This page contains the list of all the annotations provided by AndroidAnnotations, with links to their documentation.
 
-> If you find a missing annotation, a broken link, or anything that's not up to date, please let us know by creating [an issue](https://github.com/excilys/androidannotations/issues/new).
+> If you find a missing annotation, a broken link, or anything that's not up to date, please let us know by creating [an issue](https://github.com/androidannotations/androidannotations/issues/new).
 
 ## Enhanced components
 

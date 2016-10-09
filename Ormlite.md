@@ -1,4 +1,4 @@
-This annotation is part of the [`ormlite` plugin](https://github.com/excilys/androidannotations/wiki/Building-Project-Gradle#adding-more-aa-plugins).
+This annotation is part of the [`ormlite` plugin](https://github.com/androidannotations/androidannotations/wiki/Building-Project-Gradle#adding-more-aa-plugins).
 
 > Since AndroidAnnotations 2.7
 

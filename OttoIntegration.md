@@ -3,7 +3,7 @@
 ## Integrating Otto and AndroidAnnotations
 
   1. [Add AndroidAnnotations](GettingStarted) to your project.
-  2. Add the [`otto` AA plugin](https://github.com/excilys/androidannotations/wiki/Building-Project-Gradle#adding-more-aa-plugins) to your project
+  2. Add the [`otto` AA plugin](https://github.com/androidannotations/androidannotations/wiki/Building-Project-Gradle#adding-more-aa-plugins) to your project
   3. [Add `otto`](http://square.github.io/otto/#download) to your project.
   4. Create a `singleton` class for the bus that can be injected with AA using the `@EBean` annotation.  
   5. Create the event class that will transit through the bus.

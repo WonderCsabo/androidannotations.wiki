@@ -2,13 +2,13 @@ Here you can read information about how to contribute to our documentation in th
 
 ##General steps for editing the wiki
 
-* [Fork](https://github.com/excilys/androidannotations/fork) the repository
+* [Fork](https://github.com/androidannotations/androidannotations/fork) the repository
 * Open the wiki in it.
 * It should say the wiki is empty, create the home page with the green button.
 * Write anything to the page and save it.
 * At this point it returns an error message, but that is expected. In the background, the main wiki is cloned and all pages are available in your fork.
 * Edit or create the pages you want.
-* [Open an issue](https://github.com/excilys/androidannotations/issues/new) to notify us about your contribution, then we can merge your changes to the main wiki.
+* [Open an issue](https://github.com/androidannotations/androidannotations/issues/new) to notify us about your contribution, then we can merge your changes to the main wiki.
 
 ##Steps for merging upstream changes
 

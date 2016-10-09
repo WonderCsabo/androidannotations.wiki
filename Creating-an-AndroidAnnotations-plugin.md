@@ -13,14 +13,14 @@ A typical plugin will consist of two modules, just like AndroidAnnotations core:
    * depend on the API jar
    * depend on `org.androidannotations:androidannotations`
 
-You can create these with the build system of your choice, but you may want to look at [one of AA's core plugins](https://github.com/excilys/androidannotations/tree/develop/AndroidAnnotations/androidannotations-ormlite) as an example.
+You can create these with the build system of your choice, but you may want to look at [one of AA's core plugins](https://github.com/androidannotations/androidannotations/tree/develop/AndroidAnnotations/androidannotations-ormlite) as an example.
 
 You must choose a name for your plugin, which should be unique, so it can be found in the classpath without problems.
 
 In these modules, you have to include some meta-data so the main AndroidAnnotations processor can find and invoke your plugin:
 
-* in the API jar, add a resource named `{pluginname}-api.properties` (like [this](https://github.com/excilys/androidannotations/blob/develop/AndroidAnnotations/androidannotations-ormlite/ormlite-api/src/main/resources/ormlite-api.properties)),
-* in the processor jar, add a resource named `{pluginname}.properties` (like [this](https://github.com/excilys/androidannotations/blob/develop/AndroidAnnotations/androidannotations-ormlite/ormlite/src/main/resources/ormlite.properties)).
+* in the API jar, add a resource named `{pluginname}-api.properties` (like [this](https://github.com/androidannotations/androidannotations/blob/develop/AndroidAnnotations/androidannotations-ormlite/ormlite-api/src/main/resources/ormlite-api.properties)),
+* in the processor jar, add a resource named `{pluginname}.properties` (like [this](https://github.com/androidannotations/androidannotations/blob/develop/AndroidAnnotations/androidannotations-ormlite/ormlite/src/main/resources/ormlite.properties)).
 
 Substitute `pluginname` with the real name of your plugin. Both of these files should have this content:
 
@@ -30,7 +30,7 @@ version=YOUR_VERSION
 
 Substitute `YOUR_VERSION` with the real version of your plugin, which should be for example the Maven version of the artefact.
 
-Create the service descriptor file in your processor module, named *META-INF/services/org.androidannotations.plugin.AndroidAnnotationsPlugin*, like [this](https://github.com/excilys/androidannotations/blob/develop/AndroidAnnotations/androidannotations-ormlite/ormlite/src/main/resources/META-INF/services/org.androidannotations.plugin.AndroidAnnotationsPlugin). It should contain one line, the fully qualified class name of your plugin class:
+Create the service descriptor file in your processor module, named *META-INF/services/org.androidannotations.plugin.AndroidAnnotationsPlugin*, like [this](https://github.com/androidannotations/androidannotations/blob/develop/AndroidAnnotations/androidannotations-ormlite/ormlite/src/main/resources/META-INF/services/org.androidannotations.plugin.AndroidAnnotationsPlugin). It should contain one line, the fully qualified class name of your plugin class:
 
 ```java
 com.example.YourPlugin
