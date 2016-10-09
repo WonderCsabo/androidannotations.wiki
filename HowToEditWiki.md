@@ -19,7 +19,7 @@ cd androidannotations.wiki
 ```
 * Add the upstream remote
 ```sh
-git remote add upstream git@github.com:excilys/androidannotations.wiki.git
+git remote add upstream git@github.com:androidannotations/androidannotations.wiki.git
 ```
 * Fetch and merge new content from upstream
 ```sh

@@ -15,13 +15,12 @@
 * Join the [Mailing list](http://groups.google.com/group/androidannotations)
 * Create [an issue](https://github.com/androidannotations/androidannotations/issues)
 * Tag on [Stack Overflow](http://stackoverflow.com/questions/tagged/android-annotations)
-* Ask on [Gitter](https://gitter.im/excilys/androidannotations)
+* Ask on [Gitter](https://gitter.im/androidannotations/androidannotations)
 
 ### Enjoying AndroidAnnotations
 
 * [[Apps using AndroidAnnotations]]
 * [[References]]
-* [[Sponsors]]
 * [Twitter](https://twitter.com/#!/AndAnnotations)
 * [Google +](https://plus.google.com/106206799999983258245)
 

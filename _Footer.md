@@ -1,1 +1,0 @@
-AndroidAnnotations was created by [Pierre-Yves Ricau](http://piwai.info) and was originally sponsored by [eBusinessInformations](http://www.ebusinessinformation.fr).

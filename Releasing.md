@@ -55,29 +55,6 @@ git log --format='%aN <%aE>' androidannotations-2.6...develop | awk '{arr[$0]++}
 ```
   * Update the welcome page if necessary
 
-## Deploying a snapshot
-
-You might want to deploy a snapshot, for instance to let users test a bugfix without having to create a stable release.
-
-To do so, enter the following command : `mvn clean deploy`
-
-The snapshot should be available in the **snapshots** [Maven repository](http://repository.excilys.com/content/repositories/snapshots).
-
-## Deploying a new frozen version of CodeModel
-The following conf is needed in settings.xml:
-```xml
-    <server>
-      <id>excilys-thirdparty</id>
-      <username>USERNAME</username>
-      <password>PASSWORD</password>
-    </server>
-```
-The following command line deploys all artifacts.
-```
-mvn deploy:deploy-file -Dfile=/home/pyricau/.m2/repository/com/sun/codemodel/codemodel/2.5-SNAPSHOT/codemodel-2.5-SNAPSHOT-sources.jar -Dversion=2.5-FROZEN-AA -Durl=http://repository.excilys.com/content/repositories/thirdparty -DrepositoryId=excilys-thirdparty -DgroupId=com.sun.codemodel -DartifactId=codemodel -Dpackaging=jar -Dclassifier=sources
-```
-
-
 ## Releasing a bugfix version
   * Create a hotfix branch from master `git checkout -b hotfix/<hotfix-ver> master`
   * Update the version number `mvn versions:set -DnewVersion=<hotfix-ver>-SNAPSHOT -DgenerateBackupPoms=false`
