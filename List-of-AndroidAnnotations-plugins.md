@@ -1,1 +1,2 @@
 * [Green Annotations](https://github.com/tmtron/green-annotations) - An Android Annotations plugin to support Green Robot.
+* [AndroidAnnotations PermissionsDispatcher Plugin](https://github.com/AleksanderMielczarek/AndroidAnnotationsPermissionsDispatcherPlugin) - Plugin for AndroidAnnotations allowing to use it together with PermissionsDispatcher.
