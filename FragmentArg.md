@@ -31,8 +31,8 @@ public class MyFragment extends Fragment {
 @EFragment
 public class MyFragment extends Fragment {
 
-  @FragmentArg
-  void setOneFragmentArg(@FragmentArg("myStringArgument") String myMessage){
+  @FragmentArg("myStringArgument")
+  void setOneFragmentArg(String myMessage){
     // do something with myMessage
   }
   
