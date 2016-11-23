@@ -6,9 +6,9 @@ We want to facilitate the **writing** and the **maintenance** of Android applica
 
 We believe that simple code with **clear intents** is the best way to achieve those goals.
 
-**Robert C. Martin** wrote:
+**Robert C. Martin** wrote in "Clean Code: A Handbook of Agile Software Craftsmanship":
 
-> _The ratio of time spent reading [code] versus writing is well over 10 to 1 [therefore] making it easy to read makes it easier to write._
+> _The ratio of time spent reading [code] versus writing is well over 10 to 1. [...] Of course there’s no way to write code without reading it, so making it easy to read actually makes it easier to write._
 
 While we all enjoy developing Android applications, we often wonder: Why do we always need to write the same code over and over? Why are our apps harder and harder to maintain?  `Context` and `Activity` **god objects**, complexity of juggling with **threads**, hard to discover API, loads of **anonymous listener classes**, tons of unneeded **casts**... can't we improve that?
 
