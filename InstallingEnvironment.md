@@ -5,7 +5,6 @@ Developing an annotation processor is not something very common, but hopefully w
 ## Installing the environment
 
   * Install [Git](http://git-scm.com/)
-  * Install [Maven >= 3.2.1](http://maven.apache.org/download.cgi)
   * Install [IntelliJ 15](https://www.jetbrains.com/idea)
   * Install the [latest version](http://developer.android.com/sdk/installing/index.html) of the **Android SDK**
     * In the SDK Manager, Install the latest **SDK Tools**, **Build Tools**, **Platform Tools** and **SDK Platform 16**
