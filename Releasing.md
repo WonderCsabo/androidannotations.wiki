@@ -29,8 +29,8 @@ This page is addressed to **AndroidAnnotations** developers. It documents the st
 git checkout develop
 git pull
 git checkout -b release/<release-ver>
-mvn clean release:prepare -DdevelopmentVersion=<next-ver> -DreleaseVersion=<release-ver> -Dtag=androidannotations-<release-ver>
-mvn release:perform
+./mvnw clean release:prepare -DdevelopmentVersion=<next-ver> -DreleaseVersion=<release-ver> -Dtag=androidannotations-<release-ver>
+./mvnw release:perform
 git checkout master
 git merge --no-ff androidannotations-<release-ver>
 git checkout develop
@@ -57,14 +57,14 @@ git log --format='%aN <%aE>' androidannotations-2.6...develop | awk '{arr[$0]++}
 
 ## Releasing a bugfix version
   * Create a hotfix branch from master `git checkout -b hotfix/<hotfix-ver> master`
-  * Update the version number `mvn versions:set -DnewVersion=<hotfix-ver>-SNAPSHOT -DgenerateBackupPoms=false`
+  * Update the version number `./mvnw versions:set -DnewVersion=<hotfix-ver>-SNAPSHOT -DgenerateBackupPoms=false`
   * Make the required changes
-  * Run `mvn license:check` to check the license headers
+  * Run `./mvnw license:check` to check the license headers
   * Commit the needed changes
   * Create a new hotfix release 
 ```
-mvn clean release:prepare -DdevelopmentVersion=<develop-version>-SNAPSHOT -DreleaseVersion=<hotfix-ver> -Dtag=androidannotations-<hotfix-ver>
-mvn release:perform
+./mvnw clean release:prepare -DdevelopmentVersion=<develop-version>-SNAPSHOT -DreleaseVersion=<hotfix-ver> -Dtag=androidannotations-<hotfix-ver>
+./mvnw release:perform
 ```
   * Merge hotfix back on master: `git checkout master && git merge hotfix/<hotfix-ver>~1 --no-ff`
   * Merge the changes back on develop `git checkout develop && git merge hotfix/<hotfix-ver> --no-ff`

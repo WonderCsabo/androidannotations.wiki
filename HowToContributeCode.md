@@ -15,7 +15,7 @@ You should provide contributions by pushing changes on your fork of androidannot
 
 ## Checklist for contributed code
 
-  * All files should have an [Apache 2 License](http://www.apache.org/licenses/LICENSE-2.0) header. To do so, simply run this command in the **AndroidAnnotations** parent project: `mvn license:format`
+  * All files should have an [Apache 2 License](http://www.apache.org/licenses/LICENSE-2.0) header. To do so, simply run this command in the **AndroidAnnotations** parent project: `./mvnw license:format`
   * **Do not put any `@author` comment**. Git keeps track of all your changes and `@author` does more harm then good.
   * All annotations should have proper **JavaDoc**. Describe the feature, how it can be used and what limitation the annotation have and code examples. You can look at existing annotations for examples.
   * **Commits** should be clear, traceable and grouped according to their intention as

@@ -19,7 +19,7 @@ git clone git@github.com:YOUR_USERNAME/androidannotations.git
 ```
 
 ## Importing into IntelliJ
-  * First make sure the project builds on the command line. Open a terminal in the *AndroidAnnotations* folder inside the repository, then execute `mvn install`.
+  * First make sure the project builds on the command line. Open a terminal in the *AndroidAnnotations* folder inside the repository, then execute `./mvnw install`.
   * Go to **File** > **Open** > browse folder the *AndroidAnnotations/pom.xml* file in the repository and double-click it.
   * Unfortunately, due to an [IntelliJ bug](https://youtrack.jetbrains.com/issue/IDEA-137516), you have to adjust the *AndroidManifest.xml* and *res* folder paths manually. Go to **File** > **Project structure** > **Facets**. For each facet, in the **Structure** tab, change the manifest to point to *src/main/AndroidManifest.xml* inside the module,  and the resources directory to point to *src/main/res* inside the module. In the **Maven** tab, uncheck the *Manifest* and *Resources directory* checkboxes, so IntelliJ will not undo your settings when you reimport the project.
 
