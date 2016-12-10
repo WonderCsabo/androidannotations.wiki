@@ -18,6 +18,19 @@ This page is addressed to **AndroidAnnotations** developers. It documents the st
       <password>PASSWORD</password>
     </server>
   </servers>
+
+  <profiles>
+    <profile>
+      <id>AA</id>
+      <properties>
+        <gpg.passphrase>AA_GPG_PASSPHRASE</gpg.passphrase>
+      </properties>
+    </profile>
+  </profiles>
+
+  <activeProfiles>
+    <activeProfile>AA</activeProfile>
+  </activeProfiles>
 </settings>
 ```
 
