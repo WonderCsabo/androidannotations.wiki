@@ -4,7 +4,6 @@ This page is addressed to **AndroidAnnotations** developers. It documents the st
 
 ## Needed software and configuration
 
-  * Install [Maven](http://maven.apache.org/download.html)
   * Add the user informations to your Settings.xml
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
