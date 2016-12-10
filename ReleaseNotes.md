@@ -2,7 +2,32 @@ Thanks a lot to all the [contributors](https://github.com/androidannotations/and
 
 Releases are available via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 
-<h2>Latest stable release : 4.1.0 <a href="#wiki-4.1.0" name="4.1.0">#</a></h2>
+<h2>Latest stable release : 4.2.0 <a href="#wiki-4.2.0" name="4.2.0">#</a></h2>
+
+Released on 10 December, 2016
+
+### Main changes
+* [#1911](https://github.com/androidannotations/androidannotations/issues/1911) Support instance state for custom views
+* [#1913](https://github.com/androidannotations/androidannotations/issues/1913) Support ShortcutManager with `@SystemService`
+
+### Minor changes
+* [#1861](https://github.com/androidannotations/androidannotations/issues/1861) Allow plugins to easily get `<meta-data />` from AndroidManifest.xml
+* [#1906](https://github.com/androidannotations/androidannotations/issues/1906) Add maven wrapper to main project and the maven sample
+
+### Bug fixes
+* [#1848](https://github.com/androidannotations/androidannotations/issues/1848) Fix an issue with method injection for resources
+* [#1893](https://github.com/androidannotations/androidannotations/issues/1893) Rename variables used when processing `@Trace` to avoid name collisions
+* [#1907](https://github.com/androidannotations/androidannotations/issues/1907) Do not attempt to clear a view injected with a method
+* [#1908](https://github.com/androidannotations/androidannotations/issues/1908) Fix NPE when reading a byte array from an Intent when handling `@OnActivityResult`
+
+### Contributors
+* Csaba Kozák [@WonderCsabo](https://github.com/androidannotations/androidannotations/commits?author=WonderCsabo)
+* Kay-Uwe Janssen [@dodgex](https://github.com/androidannotations/androidannotations/commits?author=dodgex)
+* Péter Simon [@simopete](https://github.com/androidannotations/androidannotations/commits?author=simopete)
+* Adrián Rivero [@smaugho](https://github.com/androidannotations/androidannotations/commits?author=smaugho)
+
+
+<h2>4.1.0 <a href="#wiki-4.1.0" name="4.1.0">#</a></h2>
 
 Released on 4 August, 2016
 
@@ -34,7 +59,7 @@ Released on 4 August, 2016
 * [@rom1v](https://github.com/androidannotations/androidannotations/commits?author=rom1v)
 
 
-<h2>Latest stable release : 4.0.0 <a href="#wiki-4.0.0" name="4.0.0">#</a></h2>
+<h2>4.0.0 <a href="#wiki-4.0.0" name="4.0.0">#</a></h2>
 
 Released on March 15, 2016
 
