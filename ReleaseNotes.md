@@ -79,6 +79,7 @@ After updating, please consult the [**migration guide**](https://github.com/andr
 * [#1607](https://github.com/androidannotations/androidannotations/issues/1607) Do not call `setIntent()` in `onNewIntent()` with `@Extra` and `@AfterExtras`
 * [#1615](https://github.com/androidannotations/androidannotations/issues/1615) Add `@Body` annotation which is required for body parameters
 * [#1631](https://github.com/androidannotations/androidannotations/issues/1631) `@Path` is required for path method parameters
+* [#1555](https://github.com/androidannotations/androidannotations/issues/1555) Allow to provide a default value for `@DefaultStringSet`
 
 ### Main changes
 * [#1280](https://github.com/androidannotations/androidannotations/issues/1280) Add an [option](s/wiki/CustomizeAnnotationProcessing#classsuffix) to change `CLASS_SUFFIX`
@@ -112,7 +113,6 @@ After updating, please consult the [**migration guide**](https://github.com/andr
 * [#1546](https://github.com/androidannotations/androidannotations/issues/1546) Use `ParameterizedTypeReference` in generic `@Rest` requests
 * [#1552](https://github.com/androidannotations/androidannotations/issues/1552) Properly override varargs methods
 * [#1553](https://github.com/androidannotations/androidannotations/issues/1553) Copy `@SharedPref` JavaDoc to generated class
-* [#1555](https://github.com/androidannotations/androidannotations/issues/1555) Allow to provide a default value for `@DefaultStringSet`
 * [#1581](https://github.com/androidannotations/androidannotations/issues/1581) Refining JavaDoc about `@OnActivityResult.Extra`
 * [#1588](https://github.com/androidannotations/androidannotations/issues/1588) Change default log level to `WARN`
 * [#1608](https://github.com/androidannotations/androidannotations/issues/1608) Add [option](https://github.com/androidannotations/androidannotations/wiki/CustomizeAnnotationProcessing#generatefinalclasses) to remove final modifier from generated classes
