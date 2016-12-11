@@ -12,6 +12,7 @@ Released on 10 December, 2016
 
 ### Minor changes
 * [#1861](https://github.com/androidannotations/androidannotations/issues/1861) Allow plugins to easily get `<meta-data />` from AndroidManifest.xml
+* [#1878](https://github.com/androidannotations/androidannotations/issues/1878) Quote string values for `@DefaultString` methods in JavaDoc of generated shared preference classes
 * [#1906](https://github.com/androidannotations/androidannotations/issues/1906) Add maven wrapper to main project and the maven sample
 
 ### Bug fixes
@@ -25,6 +26,7 @@ Released on 10 December, 2016
 * Kay-Uwe Janssen [@dodgex](https://github.com/androidannotations/androidannotations/commits?author=dodgex)
 * Péter Simon [@simopete](https://github.com/androidannotations/androidannotations/commits?author=simopete)
 * Adrián Rivero [@smaugho](https://github.com/androidannotations/androidannotations/commits?author=smaugho)
+* Jan Lippert [@ironjan](https://github.com/androidannotations/androidannotations/commits?author=ironjan)
 
 
 <h2>4.1.0 <a href="#wiki-4.1.0" name="4.1.0">#</a></h2>
