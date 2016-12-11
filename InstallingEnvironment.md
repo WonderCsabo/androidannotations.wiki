@@ -5,7 +5,7 @@ Developing an annotation processor is not something very common, but hopefully w
 ## Installing the environment
 
   * Install [Git](http://git-scm.com/)
-  * Install [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html) >= 1.7
+  * Install [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
   * Install [IntelliJ](https://www.jetbrains.com/idea)
   * Install the [latest version](http://developer.android.com/sdk/installing/index.html) of the **Android SDK**
     * In the SDK Manager, Install the latest **SDK Tools**, **Build Tools**, **Platform Tools** and **SDK Platform 16**
