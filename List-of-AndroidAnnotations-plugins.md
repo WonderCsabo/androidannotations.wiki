@@ -1,2 +1,3 @@
 * [Green Annotations](https://github.com/tmtron/green-annotations) - An Android Annotations plugin to support Green Robot.
 * [AndroidAnnotations PermissionsDispatcher Plugin](https://github.com/AleksanderMielczarek/AndroidAnnotationsPermissionsDispatcherPlugin) - Plugin for AndroidAnnotations allowing to use it together with PermissionsDispatcher.
+* [AndroidAnnotations Interval Click Plugin](https://github.com/m0er/androidannotations-interval-click-plugin) - Plugin to prevent multiple clicks in the same time period.
