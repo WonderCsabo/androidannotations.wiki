@@ -20,3 +20,7 @@ The attributes values are automatically saved when the system call [onSaveInstan
 > Since AndroidAnnotations **2.7**
 
 You can also use `@InstanceState` in a fragment annotated with `@EFragment`.
+
+> Since AndroidAnnotations **4.2**
+
+You can also use `@InstanceState` in a view annotated with `@EView` or `@EViewGroup`.
