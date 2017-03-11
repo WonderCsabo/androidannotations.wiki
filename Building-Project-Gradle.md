@@ -34,14 +34,14 @@ android {
     defaultConfig {
         minSdkVersion 9
         targetSdkVersion 25
-    }
 
-    // If you have different applicationIds for buildTypes or productFlavors uncomment this block.
-    //javaCompileOptions {
-    //    annotationProcessorOptions {
-    //        arguments = ["resourcePackageName": android.defaultConfig.applicationId]
-    //    }
-    //}
+        // If you have different applicationIds for buildTypes or productFlavors uncomment this block.
+        //javaCompileOptions {
+        //    annotationProcessorOptions {
+        //        arguments = ["resourcePackageName": android.defaultConfig.applicationId]
+        //    }
+        //}
+    }
 }
 ```
 
