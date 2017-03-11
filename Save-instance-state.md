@@ -1,3 +1,5 @@
+You can only use `@InstanceState` on types that can be stored in a Bundle. Such as primitives or types that implement Serializable or Parcelable or an annotated Parceler bean.
+
 > Since AndroidAnnotations **2.5**
 
 You can save the instance state of your activity when it is destroyed by annotating your attributes :
