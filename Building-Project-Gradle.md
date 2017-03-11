@@ -1,6 +1,7 @@
-You can use the [android-apt](https://bitbucket.org/hvisser/android-apt) Gradle plugin to launch AndroidAnnotation processing.
+Starting with version 2.3.0 the Android Plugin has built-in support for annotation processors.
+If you require to use an older version of the plugin you can find an older version of this page explaining the use of `android-apt` plugin [here](https://github.com/androidannotations/androidannotations/wiki/Building-Project-Gradle/4c5c653ead0a501be54942acaed3e2cdbac6f81e).
 
-Here is a quick working sample:
+Here is a working sample for Android Plugin 2.3.0:
 
 ```groovy
 buildscript {
@@ -9,9 +10,7 @@ buildscript {
     }
     dependencies {
         // replace with the current version of the Android plugin
-        classpath 'com.android.tools.build:gradle:1.5.0'
-        // replace with the current version of the android-apt plugin
-        classpath 'com.neenbedankt.gradle.plugins:android-apt:1.8'
+        classpath 'com.android.tools.build:gradle:2.3.0'
     }
 }
 
@@ -21,33 +20,28 @@ repositories {
 }
 
 apply plugin: 'com.android.application'
-apply plugin: 'android-apt'
-def AAVersion = 'XXX'
 
+def AAVersion = 'XXX'
 dependencies {
-    apt "org.androidannotations:androidannotations:$AAVersion"
+    annotationProcessor "org.androidannotations:androidannotations:$AAVersion"
     compile "org.androidannotations:androidannotations-api:$AAVersion"
 }
 
-apt {
-    arguments {
-        // you should set your package name here if you are using different application IDs
-        // resourcePackageName "your.package.name"
-
-        // You can set optional annotation processing options here, like these commented options:
-        // logLevel 'INFO'
-        // logFile '/var/log/aa.log'
-    }
-}
-
 android {
-    compileSdkVersion 23
-    buildToolsVersion "23.0.2"
+    compileSdkVersion 25
+    buildToolsVersion "25.0.2"
 
     defaultConfig {
         minSdkVersion 9
-        targetSdkVersion 23
+        targetSdkVersion 25
     }
+
+    // If you have different applicationIds for buildTypes or productFlavors uncomment this block.
+    //javaCompileOptions {
+    //    annotationProcessorOptions {
+    //        arguments = ["resourcePackageName": android.defaultConfig.applicationId]
+    //    }
+    //}
 }
 ```
 
@@ -56,7 +50,7 @@ android {
 If you are using more AA plugins, you must declare additional dependencies:
 ```groovy
 dependencies {
-    apt "org.androidannotations:{plugin-name}:$AAVersion"
+    annotationProcessor "org.androidannotations:{plugin-name}:$AAVersion"
     compile "org.androidannotations:{plugin-name}-api:$AAVersion"
 }
 ```
@@ -90,7 +84,7 @@ Finally, in dependencies, where you use `$AAVersion`, use `$AASnapshotVersion` i
 
 ```groovy
 dependencies {
-    apt "org.androidannotations:androidannotations:$AASnapshotVersion"
+    annotationProcessor "org.androidannotations:androidannotations:$AASnapshotVersion"
     compile "org.androidannotations:androidannotations-api:$AASnapshotVersion"
 }
 ```
