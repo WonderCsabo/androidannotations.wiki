@@ -125,21 +125,26 @@ To pass annotation processing argument with maven you MUST use the `maven-compil
 
 ## Gradle
 
-Thanks to [android-apt](https://bitbucket.org/hvisser/android-apt) Gradle plugin we're able to set annotation processing arguments. Here is how to use it:
+As of Android Plugin 2.3.0  we're able to set annotation processing arguments with the `javaCompileOptions`block inside the `defaultConfig` block. Here is how to use it:
 
 ```groovy
-apply plugin: 'android-apt'
-
 dependencies {
-    apt "org.androidannotations:androidannotations:$AAVersion"
+    annotationProcessor "org.androidannotations:androidannotations:$AAVersion"
     compile "org.androidannotations:androidannotations-api:$AAVersion"
 }
 
-apt {
-    arguments {
-        // you can set annotation processing options here
-        logLevel 'TRACE'
-        logAppenderConsole 'true'
+android {
+        // other config...
+
+    defaultConfig {
+        // other config...
+
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments = ["logLevel": "TRACE,
+                             "logAppenderConsole": "true"]
+            }
+        }
     }
 }
 ```
