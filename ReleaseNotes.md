@@ -2,7 +2,45 @@ Thanks a lot to all the [contributors](https://github.com/androidannotations/and
 
 Releases are available via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 
-<h2>Latest stable release : 4.2.0 <a href="#wiki-4.2.0" name="4.2.0">#</a></h2>
+<h2>Latest stable release : 4.3.0 <a href="#wiki-4.3.0" name="4.3.0">#</a></h2>
+
+Released on 19 March, 2017
+
+### Main changes
+* [#1975](https://github.com/androidannotations/androidannotations/issues/1975) Fix lib manifest finding with Gradle plugin 2.3 
+* [#1918](https://github.com/androidannotations/androidannotations/issues/1918) Add `name` parameter to `@SharedPref` 
+
+### Minor changes
+* [#1969](https://github.com/androidannotations/androidannotations/issues/1969) Use `elapsedRealtime` instead of `currentTimeMillis` for `@Background` delay
+* [#1917](https://github.com/androidannotations/androidannotations/issues/1917) Update versions in sample projects 
+
+### Bug fixes
+* [#1945](https://github.com/androidannotations/androidannotations/issues/1945) `@IgnoreWhen(IgnoreWhen.State.VIEW_DESTROYED)` methods are no longer called before the `Fragment` has been created/recreated 
+* [#1968](https://github.com/androidannotations/androidannotations/issues/1968) Injected `@InstanceState` fields are now available in `onRestoreInstanceState()`
+* [#1967](https://github.com/androidannotations/androidannotations/issues/1967) Fix `@ViewsById` resulted in empty list with method injection
+* [#1962](https://github.com/androidannotations/androidannotations/issues/1962) Fix `@InjectMenu` injected a not-yet inflated `Menu`
+* [#1956](https://github.com/androidannotations/androidannotations/issues/1956) Fix AndroidManifest meta-data parsing 
+* [#1916](https://github.com/androidannotations/androidannotations/issues/1916) Fix JavaDoc in generated classes 
+
+### Other
+* [#1984](https://github.com/androidannotations/androidannotations/issues/1984) Run dex in process for example projects 
+* [#1983](https://github.com/androidannotations/androidannotations/issues/1983) Fix SNAPSHOT deployment 
+* [#1982](https://github.com/androidannotations/androidannotations/issues/1982) Trigger SNAPSHOT deployment for JDK8 builds 
+* [#1971](https://github.com/androidannotations/androidannotations/issues/1971) Update versions in example projects 
+* [#1922](https://github.com/androidannotations/androidannotations/issues/1922) Update dependencies 
+* [#1920](https://github.com/androidannotations/androidannotations/issues/1920) Update developers in pom.xml 
+* [#1919](https://github.com/androidannotations/androidannotations/issues/1919) Add issue template 
+
+
+### Contributors
+* Csaba Kozák [@WonderCsabo](https://github.com/androidannotations/androidannotations/commits?author=WonderCsabo)
+* Kay-Uwe Janssen [@dodgex](https://github.com/androidannotations/androidannotations/commits?author=dodgex)
+* Péter Simon [@simopete](https://github.com/androidannotations/androidannotations/commits?author=simopete)
+* Adrián Rivero [@smaugho](https://github.com/androidannotations/androidannotations/commits?author=smaugho)
+* Anders Tidbeck [@tidbeck](https://github.com/androidannotations/androidannotations/commits/develop?author=tidbeck)
+
+
+<h2>4.2.0 <a href="#wiki-4.2.0" name="4.2.0">#</a></h2>
 
 Released on 10 December, 2016
 
