@@ -6,13 +6,16 @@ Releases are available via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 
 Released on 19 March, 2017
 
+### Breaking changes
+> As part of [#1971](https://github.com/androidannotations/androidannotations/issues/1971) and [#1982](https://github.com/androidannotations/androidannotations/issues/1982) we changed the builds to produce Java 8 artifacts. This means you need to use JDK8 for compiling your project with AndroidAnnotations
+
 ### Main changes
 * [#1975](https://github.com/androidannotations/androidannotations/issues/1975) Fix lib manifest finding with Gradle plugin 2.3 
 * [#1918](https://github.com/androidannotations/androidannotations/issues/1918) Add `name` parameter to `@SharedPref` 
 
 ### Minor changes
 * [#1969](https://github.com/androidannotations/androidannotations/issues/1969) Use `elapsedRealtime` instead of `currentTimeMillis` for `@Background` delay
-* [#1917](https://github.com/androidannotations/androidannotations/issues/1917) Update versions in sample projects 
+* [#1971](https://github.com/androidannotations/androidannotations/issues/1971) Update versions in example projects 
 
 ### Bug fixes
 * [#1945](https://github.com/androidannotations/androidannotations/issues/1945) `@IgnoreWhen(IgnoreWhen.State.VIEW_DESTROYED)` methods are no longer called before the `Fragment` has been created/recreated 
@@ -26,7 +29,7 @@ Released on 19 March, 2017
 * [#1984](https://github.com/androidannotations/androidannotations/issues/1984) Run dex in process for example projects 
 * [#1983](https://github.com/androidannotations/androidannotations/issues/1983) Fix SNAPSHOT deployment 
 * [#1982](https://github.com/androidannotations/androidannotations/issues/1982) Trigger SNAPSHOT deployment for JDK8 builds 
-* [#1971](https://github.com/androidannotations/androidannotations/issues/1971) Update versions in example projects 
+* [#1917](https://github.com/androidannotations/androidannotations/issues/1917) Update versions in sample projects
 * [#1922](https://github.com/androidannotations/androidannotations/issues/1922) Update dependencies 
 * [#1920](https://github.com/androidannotations/androidannotations/issues/1920) Update developers in pom.xml 
 * [#1919](https://github.com/androidannotations/androidannotations/issues/1919) Add issue template 
