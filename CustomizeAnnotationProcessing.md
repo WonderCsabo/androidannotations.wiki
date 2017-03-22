@@ -141,7 +141,7 @@ android {
 
         javaCompileOptions {
             annotationProcessorOptions {
-                arguments = ["logLevel": "TRACE,
+                arguments = ["logLevel": "TRACE",
                              "logAppenderConsole": "true"]
             }
         }
