@@ -13,15 +13,15 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 
 ### Enhanced components
 
-* How to enhance [[Activities|Enhance Activities]
+* How to enhance [[Activities|Enhance Activities]]
 * How to enhance [[Fragments|Enhance Fragments]]
-* How to enhance [[custom classes|Enhance custom classes]
-* How to enhance [[custom views|Enhance custom views]
+* How to enhance [[custom classes|Enhance custom classes]]
+* How to enhance [[custom views|Enhance custom views]]
 * How to enhance your [Application class](Enhancing-the-Application-class)
-* How to enhance [[Services|Enhance Services]
-* How to enhance [[IntentServices|Enhance IntentServices]
-* How to enhance [[BroadcastReceivers|Enhance BroadcastReceivers]
-* How to enhance [[ContentProviders|Enhance ContentProviders]
+* How to enhance [[Services|Enhance Services]]
+* How to enhance [[IntentServices|Enhance IntentServices]]
+* How to enhance [[BroadcastReceivers|Enhance BroadcastReceivers]]
+* How to enhance [[ContentProviders|Enhance ContentProviders]]
 
 ### Injecting stuff
 
@@ -29,7 +29,7 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 * How to inject your project [resources](Resources)
 * How to inject [intent extras](Extras) 
 * How to inject [Android System Services](SystemServices)
-* How to inject [[Html text|Injecting Html] in TextViews
+* How to inject [[Html text|Injecting Html]] in TextViews
 * How to reinject [[NonConfiguration instances|NonConfigurationInstance]]
 * [[Simple HTTPS|Simple-HTTPS]] with HttpClient
 * How to inject [[Fragment arguments|FragmentArg]]
@@ -40,15 +40,15 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 * Listening to [AdapterView](AdapterViewEvents) events
 * Listening to [SeekBar events](SeekBarEvents) 
 * Listening to [text changes](TextChangeEvents) 
-* How to simplify handling of [[Options Menu|Handling Options Menu]
+* How to simplify handling of [[Options Menu|Handling Options Menu]]
 * Handling [key events](KeyEvents)
 * Listening to [page change events](PageChangeEvents) 
 
 ### Simple threading
 
 * How to stop worrying about [threads](WorkingWithThreads)
-* [[Fork / Join|Fork Join] for the poor Android dev
-* [[Publish progress|Publish Progress] made easy
+* [[Fork / Join|Fork Join]] for the poor Android dev
+* [[Publish progress|Publish Progress]] made easy
 * [Background tasks](BackgroundTasksAndActivityBinding) and config changes (such as **screen rotations**)
 
 ### 3rd party framework integration
@@ -64,12 +64,12 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 ### Other goodies
 
 * [[Adapters and lists|adapters and lists]], the AA way
-* How to add callbacks to execute code [[after injection]|After Injection]
+* How to add callbacks to execute code [[after injection]|After Injection]]
 * How to save your activity [instance state](Save-instance-state)
-* How to use the simple [[Rest API|Rest API]
+* How to use the simple [[Rest API|Rest API]]
 * [[Authenticated Rest Client]]
 * How to [trace the execution of your code](Trace-Method-Execution)
-* Easily setting your activity [[window features|WindowFeatureAndFullscreen]
+* Easily setting your activity [[window features|WindowFeatureAndFullscreen]]
 * How to [[unit test your application]]
 * How to use typesafe [SharedPreferences](SharedPreferencesHelpers) 
 * How to use [`PreferenceActivity`, `PreferenceFragment` and `Preference`s](PreferenceHelpers) 
