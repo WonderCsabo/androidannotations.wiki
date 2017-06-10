@@ -2,7 +2,19 @@ Thanks a lot to all the [contributors](https://github.com/androidannotations/and
 
 Releases are available via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 
-<h2>Latest stable release : 4.3.0 <a href="#wiki-4.3.0" name="4.3.0">#</a></h2>
+<h2>Latest stable release : 4.3.1 <a href="#wiki-4.3.1" name="4.3.1">#</a></h2>
+
+Released on 10 June, 2017
+
+### Minor changes
+
+* [#2006](https://github.com/androidannotations/androidannotations/pull/2006) Fix finding AndroidManifest.xml in Kotlin projects
+* [#2008](https://github.com/androidannotations/androidannotations/pull/2008) Fix compilation issue with Android O due to new signature `findViewById()` method
+
+### Contributors
+* Kay-Uwe Janssen [@dodgex](https://github.com/androidannotations/androidannotations/commits?author=dodgex)
+
+<h2>4.3.0 <a href="#wiki-4.3.0" name="4.3.0">#</a></h2>
 
 Released on 19 March, 2017
 
