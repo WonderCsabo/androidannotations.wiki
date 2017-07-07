@@ -35,7 +35,7 @@ public class MainActivity extends Activity {
         // assign binding
     }
 
-    void injectBinding2(@Binding ObjectMainActivityBinding binding) {
+    void injectBinding2(@BindingObject MainActivityBinding binding) {
         // assign binding
     }
 
