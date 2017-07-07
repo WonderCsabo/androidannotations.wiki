@@ -90,6 +90,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@IgnoredWhenDetached|IgnoredWhenDetached#ignorewhendetached]]
 * [[@IgnoreWhen|IgnoredWhenDetached#ignorewhen]]
 * [[@WakeLock|WakeLocks]]
+* [[@DataBound|Data-binding-support]]
 
 ## Resource injection
 
