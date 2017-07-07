@@ -23,7 +23,7 @@ A simple example:
 ```java
 @EActivity(resName="myLayout")
 public class MyActivity extends Activity {
-	
+
   @Click(resName={"myButton1", "myButton2"})
   public void someButtonClicked() {
   }
@@ -35,3 +35,10 @@ public class MyActivity extends Activity {
 > Since AndroidAnnotations 4.0.0
 
 AndroidAnnotations tries to recognise library projects automatically by parsing the *project.properties* file. However this file is no longer present in modern Gradle or Maven projects. You can explicitely tell AA that the project is a library project by setting the [`library` annotation processing option](https://github.com/androidannotations/androidannotations/wiki/CustomizeAnnotationProcessing#library) to `true`.
+
+## Using R2 class
+
+> Since AndroidAnnotations 4.4.0
+
+To workaround the problems explained above, the [ButterKnife Gradle plugin](https://github.com/JakeWharton/butterknife#library-projects) generates an `R2` class,
+which contains final fields. You can use this class with AndroidAnnotations, by setting the [`useR2` annotation processing option](https://github.com/androidannotations/androidannotations/wiki/CustomizeAnnotationProcessing#useR2) to `true`.

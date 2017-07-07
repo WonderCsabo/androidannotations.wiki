@@ -6,7 +6,7 @@ You have the possibility to customize annotation processing to fit your needs if
 
 > **Type:** boolean
 
-`trace` is used to enable or disable [[@Trace|Trace-Method-Execution]] annotation processing. This annotation is used to trace the execution of a method by writing log entries. 
+`trace` is used to enable or disable [[@Trace|Trace-Method-Execution]] annotation processing. This annotation is used to trace the execution of a method by writing log entries.
 
 
 ## androidManifestFile
@@ -21,6 +21,15 @@ By default, AndroidAnnotations try to find the `AndroidManifest.xml` file by loo
 > **Type:** string
 
 By default, AndroidAnnotations try to find the `R` class by extracting application package from `AndroidManifest.xml` file. But in some cases you may want to specify a custom package to look for the `R` class. This is why we added `resourcePackageName` option.
+
+
+## useR2
+
+> **Type:** boolean
+
+In case of library projects, the `R.*.*` fields are not final, so they cannot be used in annotation parameters.
+You can use [ButterKnife Gradle plugin](https://github.com/JakeWharton/butterknife#library-projects) to generate an `R2` class which contains final fields.
+With this option enabled, AndroidAnnotations will allow `R2` instead of the traditional `R` class.
 
 
 ## logFile
@@ -93,7 +102,7 @@ You should first check the [configuration](https://github.com/DayS/androidannota
 ## Eclipse
 
 1. Right-click on your project, choose "Properties"
-2. Go to `Java Compiler > Annotation Processing` 
+2. Go to `Java Compiler > Annotation Processing`
 3. Add your options in `processor options` list
 
 ## IntelliJ
