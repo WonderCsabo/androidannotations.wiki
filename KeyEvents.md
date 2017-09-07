@@ -14,7 +14,7 @@ If the key code is **not set**, the **name of the method** will be used to guess
 
 All annotated methods may return `void`, `boolean` or `Boolean`. If returning `void`, it will be considered as returning `true` (ie: the method has handled the event).
 
-##@KeyDown, @KeyUp, @KeyLongPress
+## @KeyDown, @KeyUp, @KeyLongPress
 
 The method may have zero or one parameter and this parameter can only be a `KeyEvent` (the event that was triggered). The method must not be private. Two different methods cannot handle the same key code in the same class.
 
@@ -41,7 +41,7 @@ public class MyActivity extends Activity {
 }
 ```
 
-##@KeyMultiple
+## @KeyMultiple
 
 The method may have zero, one or two parameters and these parameters can be 
 * a `int` or `Integer` (the count of action repeates) and/or

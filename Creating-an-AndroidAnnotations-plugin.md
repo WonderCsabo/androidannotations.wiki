@@ -1,10 +1,10 @@
 > Before creating a plugin, ask the AndroidAnnotations developers first. We may want to include your new annotation(s) in AA core.
 
-#Creating an AndroidAnnotations plugin
+# Creating an AndroidAnnotations plugin
 
 Since AndroidAnnotations 4.0.0, you can easily add new annotations by creating plugins. Please note that plugins can only allow to add new annotations, not to modify behaviour of existing ones, or add new parameters to them.
 
-##Structure
+## Structure
 
 A typical plugin will consist of two modules, just like AndroidAnnotations core:
 
@@ -36,7 +36,7 @@ Create the service descriptor file in your processor module, named *META-INF/ser
 com.example.YourPlugin
 ```
 
-##Creating your annotations
+## Creating your annotations
 
 In the source folder of the api module, you can create your annotations. A source file for an annotation should look like this one:
 
@@ -51,7 +51,7 @@ public @interface ToString {
 }
 ```
 
-##Creating your processor
+## Creating your processor
 
 First, you have to create the entry point class of your plugin, which should inherit from `AndroidAnnotationsPlugin`:
 ```java

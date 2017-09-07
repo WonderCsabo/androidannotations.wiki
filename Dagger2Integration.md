@@ -1,8 +1,8 @@
-##Integrating AndroidAnnotation with Dagger2
+## Integrating AndroidAnnotation with Dagger2
 
 `Dagger 2` and `AndroidAnnotations` can easily work together, combined usage of both frameworks is described here. This guide uses `Dagger 2`; for `Dagger 1`, see [[this|DaggerIntegration]] guide. The article assumes that the reader is familiar with `Dagger 2` usage of normal Android projects. If not, the [Dagger documentation](http://google.github.io/dagger) and [example projects](https://github.com/google/dagger/tree/master/examples) should be read first.
 
-###Injecting into AndroidAnnotations components with Dagger 2
+### Injecting into AndroidAnnotations components with Dagger 2
 
 Injecting dependencies into [[AA annotated components|AvailableAnnotations#enhanced-components]] does not require any additional step than normal `Dagger 2` usage. You have to annotate the components with AA annotations as usual, and you have to declare the **annotated class** (not the generated class) in your `@Component`s.
 

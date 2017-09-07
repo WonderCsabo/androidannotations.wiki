@@ -1,4 +1,4 @@
-#Integrating Parceler and AndroidAnnotations
+# Integrating Parceler and AndroidAnnotations
 
 > Since AndroidAnnotations **4.0.0**
 
@@ -51,7 +51,7 @@ Person john = new Person("John Doe", 25);
 ExtraInjectedActivity_.personExtra(john).start();
 ```
 
-###Related annotations:
+### Related annotations:
 * [[@Extra|Extras]]
 * [[@FragmentArg|FragmentArg]]
 * [[@InstanceState|Save-instance-state]]
