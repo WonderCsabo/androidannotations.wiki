@@ -1,5 +1,3 @@
-# Kotlin
-
 ## kotlin-allopen plugin (requires Kotlin 1.0.6+)
 In AndroidAnnotations 4.4.0 we added a utility annotation that can be used to tell the kotlin compiler to not declare classes or methods as final if they are annotated with our annotations.
 
