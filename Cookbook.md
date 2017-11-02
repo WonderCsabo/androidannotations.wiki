@@ -61,6 +61,7 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 * How to use [Otto event bus](OttoIntegration)
 * How to use [AndroidAnnotations with Dagger](DaggerIntegration)
 * How to use [AndroidAnnotations with Parceler](ParcelerIntegration)
+* How to use [AndroidAnnotations with Kotlin](Kotlin-support)
 
 ### Other goodies
 
