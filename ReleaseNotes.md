@@ -2,7 +2,37 @@ Thanks a lot to all the [contributors](https://github.com/androidannotations/and
 
 Releases are available via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 
-<h2>Latest stable release : 4.3.1 <a href="#wiki-4.3.1" name="4.3.1">#</a></h2>
+<h2>Latest stable release : 4.4.0 <a href="#wiki-4.4.0" name="4.4.0">#</a></h2>
+
+Released on 2 November, 2017
+
+### Main changes
+
+* [#2019](https://github.com/androidannotations/androidannotations/pull/2010) Add Data Binding support
+* [#2022](https://github.com/androidannotations/androidannotations/pull/2022) Support `R2` class for resource values
+
+### Minor changes
+
+* [#2030](https://github.com/androidannotations/androidannotations/pull/2030) Update automatic manifest finder for Gradle builds with kapt
+* [#2064](https://github.com/androidannotations/androidannotations/pull/2064) Clarify `@Rest` Javadoc
+* [#2065](https://github.com/androidannotations/androidannotations/pull/2065) Update automatic manifest finder for APK splits
+* [#2066](https://github.com/androidannotations/androidannotations/pull/2066) Do not import the `android.R` class
+* [#2068](https://github.com/androidannotations/androidannotations/pull/2068) Add support for `kotlin-allopen` plugin
+* [#2072](https://github.com/androidannotations/androidannotations/pull/2072) Validate injected field to be non-final
+
+### Bug fixes
+
+* [#2016](https://github.com/androidannotations/androidannotations/pull/2016) Fix NullPointerException in `@EIntentService` classes
+* [#2023](https://github.com/androidannotations/androidannotations/pull/2023) Use normal `R` class even when validating with `R2`
+* [#2061](https://github.com/androidannotations/androidannotations/pull/2061) Fix copying non-AA array of annotations
+* [#2062](https://github.com/androidannotations/androidannotations/pull/2062) Fix invoking wrong super method from onDetachedFromWindow
+* [#2069](https://github.com/androidannotations/androidannotations/pull/2069) Fix IllegalStateException for `@OrmLiteDao` in view
+
+### Contributors
+* Csaba Kozák [@WonderCsabo](https://github.com/androidannotations/androidannotations/commits?author=WonderCsabo)
+* Kay-Uwe Janssen [@dodgex](https://github.com/androidannotations/androidannotations/commits?author=dodgex)
+
+<h2>4.3.1 <a href="#wiki-4.3.1" name="4.3.1">#</a></h2>
 
 Released on 10 June, 2017
 
