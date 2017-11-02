@@ -1,4 +1,4 @@
-### 10/6/2017 [[The 4.3.1 release is out !|ReleaseNotes#wiki-4.3.1]]
+### 2/10/2017 [[The 4.4.0 release is out !|ReleaseNotes#wiki-4.4.0]]
 
 ### Using AndroidAnnotations
 
