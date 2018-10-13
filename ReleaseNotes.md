@@ -2,7 +2,28 @@ Thanks a lot to all the [contributors](https://github.com/androidannotations/and
 
 Releases are available via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 
-<h2>Latest stable release : 4.4.0 <a href="#wiki-4.4.0" name="4.4.0">#</a></h2>
+<h2>Latest stable release : 4.5.0 <a href="#wiki-4.5.0" name="4.5.0">#</a></h2>
+
+Released on 13 October, 2018
+
+### Main changes
+
+* [#1978](https://github.com/androidannotations/androidannotations/pull/1978) Generate classes even after validation errors
+* [#2149](https://github.com/androidannotations/androidannotations/pull/2149) Add support for AndroidX classes
+* [#2147](https://github.com/androidannotations/androidannotations/pull/2147) Fix manifest finder for Android Studio 3.2
+
+### Bug fixes
+
+* [#2148](https://github.com/androidannotations/androidannotations/pull/2148) Fix logging issues
+* [#2146](https://github.com/androidannotations/androidannotations/pull/2146) Fix potential infinite loop
+* [#2089](https://github.com/androidannotations/androidannotations/pull/2089) Fix validation of rest converter
+
+### Contributors
+* Csaba Kozák [@WonderCsabo](https://github.com/androidannotations/androidannotations/commits?author=WonderCsabo)
+* Kay-Uwe Janssen [@dodgex](https://github.com/androidannotations/androidannotations/commits?author=dodgex)
+* Adrián Rivero [@smaugho](https://github.com/androidannotations/androidannotations/commits?author=smaugho)
+
+<h2>4.4.0 <a href="#wiki-4.4.0" name="4.4.0">#</a></h2>
 
 Released on 2 November, 2017
 
