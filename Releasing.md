@@ -52,6 +52,8 @@ git branch -d release/<release-ver>
 git push origin :release/<release-ver>
 ```
 
+> Note: On Windows using WSL you might need to call `export GPG_TTY=$(tty)` before doing `./mvnw release:perform` to avoid `gpg: signing failed: Inappropriate ioctl for device`. See https://github.com/keybase/keybase-issues/issues/2798
+
 Then you need to close and release the staging repository on [Sonatype Nexus OSS](https://oss.sonatype.org/index.html). Once done, it will be synced to Maven Central a few hours later.
 
 ## After releasing
