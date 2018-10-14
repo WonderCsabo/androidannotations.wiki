@@ -2,7 +2,19 @@ Thanks a lot to all the [contributors](https://github.com/androidannotations/and
 
 Releases are available via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 
-<h2>Latest stable release : 4.5.0 <a href="#wiki-4.5.0" name="4.5.0">#</a></h2>
+<h2>Latest stable release : 4.5.1 <a href="#wiki-4.5.1" name="4.5.1">#</a></h2>
+
+Released on 14 October, 2018
+
+### Bug fixes
+
+* [#2169](https://github.com/androidannotations/androidannotations/pull/2169) Fix Android X support
+* [#2167](https://github.com/androidannotations/androidannotations/pull/2167) Fix build on JDK 10/11
+
+### Contributors
+* Kay-Uwe Janssen [@dodgex](https://github.com/androidannotations/androidannotations/commits?author=dodgex)
+
+<h2>4.5.0 <a href="#wiki-4.5.0" name="4.5.0">#</a></h2>
 
 Released on 13 October, 2018
 
