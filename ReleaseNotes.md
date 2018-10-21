@@ -2,7 +2,18 @@ Thanks a lot to all the [contributors](https://github.com/androidannotations/and
 
 Releases are available via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 
-<h2>Latest stable release : 4.5.1 <a href="#wiki-4.5.1" name="4.5.1">#</a></h2>
+<h2>Latest stable release : 4.5.2 <a href="#wiki-4.5.2" name="4.5.2">#</a></h2>
+
+Released on 21 October, 2018
+
+### Bug fixes
+
+* [#2172](https://github.com/androidannotations/androidannotations/pull/2172) Do not copy `kotlin.Metadata` to generated class
+
+### Contributors
+* Kay-Uwe Janssen [@dodgex](https://github.com/androidannotations/androidannotations/commits?author=dodgex)
+
+<h2>4.5.1 <a href="#wiki-4.5.1" name="4.5.1">#</a></h2>
 
 Released on 14 October, 2018
 
