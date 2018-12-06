@@ -41,3 +41,9 @@ public class MainActivity extends Activity {
 
 }
 ```
+
+### Errors with generated views and binding adapters
+
+Since data binding V2, you cannot pass generated `View` classes in your binding adapters, but you still have to use your generated views to let AndroidAnnotations work.
+
+There is a workaround: you can have a parent `Activit`y which inflates the generated views automatically using a little reflection. Subclass [that](https://github.com/androidannotations/androidannotations/issues/2074#issuecomment-341470413) `Activity`, and then you can reference the normal (not generated) `Views` in your XML layouts and binding adapters.
