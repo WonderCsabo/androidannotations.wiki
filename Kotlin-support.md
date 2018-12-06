@@ -38,3 +38,12 @@ allOpen {
 ```
 
 For more details about the `kotlin-allopen` plugin you can check the [Kotlin Compiler Plugins Documentation](https://kotlinlang.org/docs/reference/compiler-plugins.html)
+
+## Data binding
+
+If you are using data binding, add this block to your *build.gradle*:
+```groovy
+kapt {
+    correctErrorTypes = true
+}
+```
