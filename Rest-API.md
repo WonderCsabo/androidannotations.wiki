@@ -93,7 +93,7 @@ Before this version you can manualy add interceptors into RestTemplate instance 
 
 > Since AndroidAnnotations **3.1**
 
-It is possible to inject an [`@EBean`](Enhance custom classes) interceptor easily. Just add your annotated class to the `interceptors` parameter, and AA will inject the interceptor with all its dependencies.
+It is possible to inject an [`@EBean`](Enhance-custom-classes) interceptor easily. Just add your annotated class to the `interceptors` parameter, and AA will inject the interceptor with all its dependencies.
 
 ```java
 @EBean
@@ -116,7 +116,7 @@ public interface MyRestClient {
 
 > Since AndroidAnnotations **3.1**
 
-You can also set the `RequestFactory` of your choice. Just as for `Interceptors`, you can inject an [`@EBean`](Enhance custom classes) request factory.
+You can also set the `RequestFactory` of your choice. Just as for `Interceptors`, you can inject an [`@EBean`](Enhance-custom-classes) request factory.
 
 ```java
 @EBean
@@ -139,7 +139,7 @@ public interface MyRestClient {
 
 > Since AndroidAnnotations **4.0.0**
 
-You can also set the `ResponseErrorHandler` of your choice. Just as for `RequestFactory`, you can inject an [`@EBean`](Enhance custom classes) response error handler or a simple response error handler class which has no-argument constructor.
+You can also set the `ResponseErrorHandler` of your choice. Just as for `RequestFactory`, you can inject an [`@EBean`](Enhance-custom-classes) response error handler or a simple response error handler class which has no-argument constructor.
 
 ```java
 @EBean
