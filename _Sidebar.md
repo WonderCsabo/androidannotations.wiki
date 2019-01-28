@@ -1,4 +1,4 @@
-### 21/10/2018 [[The 4.5.2 release is out !|ReleaseNotes#wiki-4.5.2]]
+### 28/01/2019 [[The 4.6.0 release is out !|ReleaseNotes#wiki-4.6.0]]
 
 ### Using AndroidAnnotations
 

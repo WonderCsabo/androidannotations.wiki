@@ -2,7 +2,18 @@ Thanks a lot to all the [contributors](https://github.com/androidannotations/and
 
 Releases are available via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 
-<h2>Latest stable release : 4.5.2 <a href="#wiki-4.5.2" name="4.5.2">#</a></h2>
+<h2>Latest stable release : 4.6.0 <a href="#wiki-4.6.0" name="4.6.0">#</a></h2>
+
+Released on 28 January, 2019
+
+### Main changes
+* [#2175](https://github.com/androidannotations/androidannotations/pull/2175) Support Instant Apps
+* [#2174](https://github.com/androidannotations/androidannotations/pull/2174) Support Android Gradle Plugin 3.3
+
+### Contributors
+* Kay-Uwe Janssen [@dodgex](https://github.com/androidannotations/androidannotations/commits?author=dodgex)
+
+<h2>4.5.2 <a href="#wiki-4.5.2" name="4.5.2">#</a></h2>
 
 Released on 21 October, 2018
 
