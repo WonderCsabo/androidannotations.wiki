@@ -21,7 +21,7 @@
 
 * [[Apps using AndroidAnnotations]]
 * [[References]]
-* [Twitter](https://twitter.com/#!/AndAnnotations)
+* [Twitter](https://twitter.com/andannotations)
 * [Google +](https://plus.google.com/106206799999983258245)
 
 ### Improving AndroidAnnotations
