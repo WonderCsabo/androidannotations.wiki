@@ -84,7 +84,7 @@ git log --format='%aN <%aE>' androidannotations-2.6...develop | awk '{arr[$0]++}
   * Merge the changes back on develop `git checkout develop && git merge hotfix/<hotfix-ver> --no-ff`
   * Delete the hotfix branch `git branch -d hotfix/<hotfix-ver>`
   * Push the whole thing:
-````
+```
 git push origin master
 git push origin develop
 git push origin :hotfix/<hotfix-ver>
