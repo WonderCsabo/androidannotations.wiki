@@ -21,7 +21,8 @@ git clone git@github.com:YOUR_USERNAME/androidannotations.git
 
 ## Importing into IntelliJ
   * First make sure the project builds on the command line. Open a terminal in the *AndroidAnnotations* folder inside the repository, then execute `./mvnw install`.
-  * Go to **File** > **Open** > browse folder the *AndroidAnnotations/pom.xml* file in the repository and double-click it.
+  * Go to **File** > **Open** > browse folder the *AndroidAnnotations* file in the repository and double-click it.
+  * The IDE will show **Non-managed pom.xml file found** notification, expand it and click **Add as a Maven Project**.
   * Unfortunately, due to an [IntelliJ bug](https://youtrack.jetbrains.com/issue/IDEA-137516), you have to adjust the *AndroidManifest.xml* and *res* folder paths manually. Go to **File** > **Project structure** > **Facets**. For each facet, in the **Structure** tab, change the manifest to point to *src/main/AndroidManifest.xml* inside the module,  and the resources directory to point to *src/main/res* inside the module. In the **Maven** tab, uncheck the *Manifest* and *Resources directory* checkboxes, so IntelliJ will not undo your settings when you reimport the project.
 
 ## Running the compile-time tests
@@ -49,29 +50,3 @@ It is little bit trickier to debug the code generation of the *xx-test* modules,
 > Note: You may have to run the remote configuration several times, as the compiler will wait when building the other dependent modules. We did not found a way to modify the compiler settings only for the test module, please share it, if you do.
 
 > Note: Do not forget to remove the flags in *Shared build process VM options* if you do not want to debug, because the build will always pause if you hit **Make** (due to *suspend=y*).
-
-
-
-## Adjusting IntelliJ settings for our code style
-
-We require strict rules for coding styles, and this is enforced in the command line build. However it is much more convenient to setup the code formatter instead of fixing it manually after broken builds.
-
-* Install the *Checkstyle IDEA* and *Eclipse Code Formatter* plugins into IntelliJ.
-  * **File** > **Settings** > **Plugins** > **Browse repositories**.
-  * Search for these plugins, select them and install them with the green *Install* button.
-  * Restart IntelliJ.
-* You can adjust the formatter settings to meet with the conventions which AndroidAnnotations uses.
-  * Go to **File** > **Settings** > **Other settings** > **Eclipse Code Formatter**.
-  * Check *Use the Eclipse code formatter*, and browse for the *Eclipse Java Formatter config file*, select *AndroidAnnotations/eclipse-formatter.xml*.
-  * Under the imports section, check **From file** and browse for *AndroidAnnotations/eclipse.importorder*.
-  * We disallow star imports, so you have to disable them:
-    * go to **Editor** > **Code style** > **Java** > **Imports**.
-    * In the `Class count to use import with '*'` and `Names count to use import with '*'` boxes, enter *100000*.
-    * Click **OK**.
-* You can setup the Checkstyle plugin, so the coding style is verified right inside the IDE editor.
-  * Go to **File** > **Settings** > **Other settings** > **Checkstyle**.
-  * Check the *Scan test classes* box.
-  * Hit the green plus button. 
-  * In the opening window, enter *AA* in the *Description* and in the *File* field, browse for the *AndroidAnnotations/checkstyle-checks.xml* file inside the repository, click **Next**.
-  * In the next window, under the *value* field, enter the full path of the *AndroidAnnotations/checkstyle-suppressions.xml* file, and click **Next**.
-  * Check the *Active* checkbox next to your newly added configuration, and click **OK** to close the settings window.
