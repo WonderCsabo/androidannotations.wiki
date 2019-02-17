@@ -8,4 +8,3 @@ Should you have any question, please use the [mailing list](http://groups.google
 * [[How to contribute code|HowToContributeCode]]
 * [[What can I do?|WhatCanIDo]]
 * [[Releasing]]
-* [[Tweeting with ifttt.com|TweetingIfttt]]
