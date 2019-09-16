@@ -1,7 +1,7 @@
 Starting with version 2.3.0 the Android Plugin has built-in support for annotation processors.
 If you require to use an older version of the plugin you can find an older version of this page explaining the use of `android-apt` plugin [here](https://github.com/androidannotations/androidannotations/wiki/Building-Project-Gradle/4c5c653ead0a501be54942acaed3e2cdbac6f81e).
 
-Here is a working sample for Android Plugin 2.3.0:
+Here is a working sample for Android Plugin 3.4.0:
 
 ```groovy
 buildscript {
@@ -10,7 +10,7 @@ buildscript {
     }
     dependencies {
         // replace with the current version of the Android plugin
-        classpath 'com.android.tools.build:gradle:2.3.0'
+        classpath 'com.android.tools.build:gradle:3.4.0'
     }
 }
 
@@ -28,12 +28,12 @@ dependencies {
 }
 
 android {
-    compileSdkVersion 25
-    buildToolsVersion "25.0.2"
+    compileSdkVersion 29
+    buildToolsVersion "29.0.2"
 
     defaultConfig {
-        minSdkVersion 9
-        targetSdkVersion 25
+        minSdkVersion 21
+        targetSdkVersion 29
 
         // If you have different applicationIds for buildTypes or productFlavors uncomment this block.
         //javaCompileOptions {
@@ -75,9 +75,9 @@ Then, under `def AAVersion = 'XXX'`, add snapshot version this way:
 def AAVersion = 'XXX'
 def AASnapshotVersion = 'XXX-SNAPSHOT'
 ```
-with XXX being the snapshot version. For 4.0 snapshot version, it would be:
+with XXX being the snapshot version. For 4.7.0 snapshot version, it would be:
 ```groovy
-def AASnapshotVersion = '4.0-SNAPSHOT'
+def AASnapshotVersion = '4.7.0-SNAPSHOT'
 ```
 
 Finally, in dependencies, where you use `$AAVersion`, use `$AASnapshotVersion` instead:
