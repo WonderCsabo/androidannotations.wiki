@@ -102,6 +102,11 @@ Controls which encoding is used for generated source files. By default UTF-8 is 
 Indicates that the module is an Android InstantApp Feature project. The default value is false.<br/>
 Only necessary on the module having `apply plugin: 'com.android.feature'`.
 
+## incremental
+
+> **Type:** boolean
+
+Enables [Gradle-specific incremental annotation processing](https://docs.gradle.org/current/userguide/java_plugin.html#sec:incremental_annotation_processing). Turn this off if you experience any weird build issues.
 
 # How to use options
 
