@@ -29,6 +29,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@HttpsClient|Simple-HTTPS]]
 * [[@NonConfigurationInstance|NonConfigurationInstance]]
 * [[@RootContext|Enhance custom classes]]
+* [[@RootFragment|Enhance custom classes]]
 * [[@SystemService|SystemServices]]
 * [[@ViewById|Injecting-Views]]
 * [[@ViewsById|Injecting-Views]]
