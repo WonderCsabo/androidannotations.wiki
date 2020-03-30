@@ -192,6 +192,24 @@ public class MyActivity extends Activity {
 }
 ```
 
+## Injecting the root Fragment
+> Since AndroidAnnotations **4.7.0**
+
+Use it on `Fragment` fields in an `@EBean` annotated classes to inject the `Fragment` which originally injected the bean instance.
+
+```java
+@EBean
+public class MyClass {
+
+  @RootFragment
+  Fragment fragment;
+
+  // Only injected if the root fragment implements a given interface
+  @RootFragment
+  MyInterface fragment;
+}
+```
+
 ## Executing code after dependency injection
  
 When the constructor of your `@EBean` annotated class is called, it's fields have not been injected yet.
