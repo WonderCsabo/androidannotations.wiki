@@ -248,8 +248,6 @@ public class MyClass {
 
 >Since AndroidAnnotations **2.5**
 
-AndroidAnnotations currently support two scopes:
-
 * the default scope: a new bean instance is created each time a bean must be injected
 * the singleton scope: a new instance of the bean is created the first time it is needed. It is then retained and the same instance is always injected.
 
@@ -263,3 +261,7 @@ public class MySingleton {
 > **Caution**
 * If your bean has a `Singleton` scope, it will only keep a reference to the application context (using `context.getApplicationContext()`. That's because it lives longer than any activity / service, so it shouldn't keep a reference to any such Android component, to avoid memory leaks. 
 * We also disable view injection and view event binding in `@EBean` components with `Singleton` scope, for the exact same reason (views have a reference to the activity, which may therefore create a leak).
+
+>Since AndroidAnnotations **4.7**
+* the Activity scope: a new instance of the bean is created the first time it is needed in an Activity scope, it is then retained and the same instance is always returned from within the same Activity. Different Activities hold different copies of the bean.
+* the Fragment scope: a new instance of the bean is created the first time it is needed in a Fragment scope, it is then retained and the same instance is always returned from within the same Fragment. Different Fragments hold different copies of the bean.
