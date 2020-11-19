@@ -7,10 +7,10 @@ Releases are available via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 Released on 19 November, 2020
 
 ### Main changes
-* [#2202](https://github.com/androidannotations/androidannotations/pull/2285) Support Android Gradle Plugin 4.1
+* [#2285](https://github.com/androidannotations/androidannotations/pull/2285) Support Android Gradle Plugin 4.1
 
 ### Bug fixes
-* [#2202](https://github.com/androidannotations/androidannotations/pull/2269) Fix finding project folder on Windows
+* [#2269](https://github.com/androidannotations/androidannotations/pull/2269) Fix finding project folder on Windows
 
 ### Contributors
 * Csaba Kozák [@WonderCsabo](https://github.com/androidannotations/androidannotations/commits?author=WonderCsabo)
