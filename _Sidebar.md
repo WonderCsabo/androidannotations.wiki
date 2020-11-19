@@ -1,4 +1,4 @@
-### 30/03/2020 [[The 4.7.0 release is out !|ReleaseNotes#wiki-4.7.0]]
+### 19/11/2020 [[The 4.8.0 release is out !|ReleaseNotes#wiki-4.8.0]]
 
 ### Using AndroidAnnotations
 
