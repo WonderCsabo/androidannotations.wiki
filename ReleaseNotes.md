@@ -2,7 +2,20 @@ Thanks a lot to all the [contributors](https://github.com/androidannotations/and
 
 Releases are available via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 
-<h2>Latest stable release : 4.7.0 <a href="#wiki-4.7.0" name="4.7.0">#</a></h2>
+<h2>Latest stable release : 4.8.0 <a href="#wiki-4.8.0" name="4.8.0">#</a></h2>
+
+Released on 19 November, 2020
+
+### Main changes
+* [#2202](https://github.com/androidannotations/androidannotations/pull/2285) Support Android Gradle Plugin 4.1
+
+### Bug fixes
+* [#2202](https://github.com/androidannotations/androidannotations/pull/2269) Fix finding project folder on Windows
+
+### Contributors
+* Csaba Kozák [@WonderCsabo](https://github.com/androidannotations/androidannotations/commits?author=WonderCsabo)
+
+<h2>4.7.0 <a href="#wiki-4.7.0" name="4.7.0">#</a></h2>
 
 Released on 30 March, 2020
 
